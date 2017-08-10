@@ -13,24 +13,5 @@ Como se observa en la imagen anterior, un sensor de rejilla de Bragg basa su fun
 
 
 ***
-## ¿Cuál es el proyecto?
-Debido a que estos sensores son sensibles a cambios de temperatura y tensión, pretendemos crear una cámara que nos permita caracterizar el sensor ante cambios de temperatura, que resulte económico, ya que un dispositivo comercial de este tipo puede tener un precio de $4000 dolares.
-
-![red](https://user-images.githubusercontent.com/22533525/29154070-33a205a8-7d57-11e7-8939-33fca7585b63.jpg)
-
-Además, queremos que exista una comunicación inalámbrica con dispositivos móviles para ver lo que está sucediendo.
-
-***
-## ¿Cómo funciona nuestro proyecto?
-
-Lo anterior se realizará por medio de un barrido en temperatura sobre el sensor, obteniendo así en cada una la potencia de la señal óptica reflejada por el sensor.
-
-### Diagrama de bloques
-
-### Prototipo
-
-![embebidos](https://user-images.githubusercontent.com/22533525/29154069-31578d9a-7d57-11e7-969d-a581dcdf8c69.jpg)
-
-***
 ## REFERENCIAS
 1. National Instruments, Fundamentos de la Detección Óptica FBG. Disponible en: [http://www.ni.com](http://www.ni.com/white-paper/11821/es/)
