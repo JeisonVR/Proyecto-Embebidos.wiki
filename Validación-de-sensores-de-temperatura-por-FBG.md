@@ -7,13 +7,17 @@ Los sensores eléctricos han sido por décadas el mecanismo estándar para medir
 ***
 ## ¿Cuál es el proyecto?
 Debido a que estos sensores son sensibles a cambios de temperatura y tensión, pretendemos crear una cámara que nos permita caracterizar el sensor ante cambios de temperatura, que resulte económico, ya que un dispositivo comercial de este tipo puede tener un precio de $4000 dolares.
-Se pretende desarrollar un sistema económico de caracterización para sensores de temperatura ópticos (sensores de rejilla de Bragg), de funcionamiento remoto que reporte el estado en tiempo real. Lo anterior se realizará por medio de un barrido en temperatura sobre el sensor, obteniendo así en cada una la potencia de la señal óptica reflejada por el sensor.
+
+Además, queremos que exista una comunicación inalámbrica con dispositivos móviles para ver lo que está sucediendo.
 
 ***
 ## ¿Cómo funciona un sensor de rejilla de Bragg?
 
 ***
 ## ¿Cómo funciona nuestro proyecto?
+
+Lo anterior se realizará por medio de un barrido en temperatura sobre el sensor, obteniendo así en cada una la potencia de la señal óptica reflejada por el sensor.
+
 ### Diagrama de bloques
 
 ### Prototipo
