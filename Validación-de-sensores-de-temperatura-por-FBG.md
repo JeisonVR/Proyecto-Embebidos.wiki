@@ -15,15 +15,9 @@ Como se observa en la imagen anterior, un sensor de rejilla de Bragg basa su fun
 ## ¿Cuál es el proyecto?
 Debido a que estos sensores son sensibles a cambios de temperatura y tensión, pretendemos crear una cámara que nos permita caracterizar el sensor ante cambios de temperatura, que resulte económico, ya que un dispositivo comercial de este tipo puede tener un precio de $4000 dolares.
 
-
+![red](https://user-images.githubusercontent.com/22533525/29154070-33a205a8-7d57-11e7-8939-33fca7585b63.jpg)
 
 Además, queremos que exista una comunicación inalámbrica con dispositivos móviles para ver lo que está sucediendo.
-
-![](http://4.bp.blogspot.com/-KCNP5y35V58/VOD81qjtbCI/AAAAAAAAABw/s2I_gPigusk/s1600/descarga.jpeg)
-
-***
-
-
 
 ***
 ## ¿Cómo funciona nuestro proyecto?
@@ -33,6 +27,8 @@ Lo anterior se realizará por medio de un barrido en temperatura sobre el sensor
 ### Diagrama de bloques
 
 ### Prototipo
+
+![embebidos](https://user-images.githubusercontent.com/22533525/29154069-31578d9a-7d57-11e7-969d-a581dcdf8c69.jpg)
 
 ***
 ## REFERENCIAS
