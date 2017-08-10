@@ -3,6 +3,8 @@
 ## ¿Qué es un sensor FBG?
 Los sensores eléctricos han sido por décadas el mecanismo estándar para medir fenómenos físicos y mecánicos. FBG es el acrónimo de Fiber Bragg Gratting (Sensores de Rejilla de Bragg) y es un sensor de fibra óptica que refleja una longitud de onda de luz que se transmite, en respuesta a variaciones en temperatura y/o tensión. [1]
 
+![](http://www.c3comunicaciones.es/Imagenes/2016/04/Sensores-FBG-2.jpg)
+
 
 ***
 ## ¿Cuál es el proyecto?
@@ -29,5 +31,3 @@ Lo anterior se realizará por medio de un barrido en temperatura sobre el sensor
 ***
 ## REFERENCIAS
 1. National Instruments, Fundamentos de la Detección Óptica FBG. Disponible en: [http://www.ni.com](http://www.ni.com/white-paper/11821/es/)
-
-![](http://www.c3comunicaciones.es/Imagenes/2016/04/Sensores-FBG-2.jpg)
