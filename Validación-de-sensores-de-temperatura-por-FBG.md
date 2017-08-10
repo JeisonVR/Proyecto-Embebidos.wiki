@@ -1,10 +1,9 @@
-# Validación de sensores de temperatura por FBG
+# ¿Que es y como funciona un sensor FBG?
 ***
 ## ¿Qué es un sensor FBG?
 Los sensores eléctricos han sido por décadas el mecanismo estándar para medir fenómenos físicos y mecánicos. FBG es el acrónimo de Fiber Bragg Gratting (Sensores de Rejilla de Bragg) y es un sensor de fibra óptica que refleja una longitud de onda de luz que se transmite, en respuesta a variaciones en temperatura y/o tensión. [1]
 
 ![](http://www.c3comunicaciones.es/Imagenes/2016/04/Sensores-FBG-2.jpg)
-
 
 ***
 ## ¿Cuál es el proyecto?
@@ -18,6 +17,8 @@ Además, queremos que exista una comunicación inalámbrica con dispositivos mó
 
 ***
 ## ¿Cómo funciona un sensor de rejilla de Bragg?
+
+
 
 ***
 ## ¿Cómo funciona nuestro proyecto?
