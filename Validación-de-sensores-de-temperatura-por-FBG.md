@@ -1,11 +1,12 @@
 # Validación de sensores de temperatura por FBG
 ***
 ## Qué es un sensor FBG?
-Los sensores eléctricos han sido por décadas el mecanismo estándar para medir fenómenos físicos y mecánicos [1]. FBG es el acrónimo de Fiber Bragg Gratting y es un sensor que refleja una longitud de onda de luz que se transmite en respuesta a variaciones en temperatura y/o tensión. 
+Los sensores eléctricos han sido por décadas el mecanismo estándar para medir fenómenos físicos y mecánicos [1]. FBG es el acrónimo de Fiber Bragg Gratting (sensores de rejilla de Bragg) y es un sensor que refleja una longitud de onda de luz que se transmite en respuesta a variaciones en temperatura y/o tensión. 
 
 
 ***
 ## ¿Cuál es el proyecto?
+Debido a que estos sensores son sensibles a cambios de temperatura y tensión, pretendemos crear una cámara que nos permita caracterizar el sensor ante cambios de temperatura, que resulte económico, ya que un dispositivo comercial de este tipo puede tener un precio de $4000 dolares.
 Se pretende desarrollar un sistema económico de caracterización para sensores de temperatura ópticos (sensores de rejilla de Bragg), de funcionamiento remoto que reporte el estado en tiempo real. Lo anterior se realizará por medio de un barrido en temperatura sobre el sensor, obteniendo así en cada una la potencia de la señal óptica reflejada por el sensor.
 
 ***
