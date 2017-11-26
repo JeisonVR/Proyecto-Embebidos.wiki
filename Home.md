@@ -3,6 +3,27 @@
 Se pretende desarrollar un sistema  económico de  caracterización para sensores de temperatura ópticos, de funcionamiento remoto que reporte el estado en tiempo real.
 
 ***
+## Aplicación
+*** 
+## Especificaciones del sistema
+### Elementos del sistema
+### Restricciones
+### Funciones encontradas
+*** 
+## Modelo del sitema
+### Bloques básicos
+### Diseños previos
+*** 
+## Arquitectura del sistema
+### Funcionalidad de los periféricos
+*** 
+## Prototipado y pruebas
+### Diseño de la planta
+### Consideraciones
+### Trabajos previos (Otras plantas)
+*** 
+## Documentación
+*** 
 ## ¿De qué trata el proyecto?
 
 Debido a que los sensores FBG son sensibles a cambios de temperatura y tensión, pretendemos crear una cámara que nos permita caracterizar el sensor ante cambios de temperatura, que resulte económico, ya que un dispositivo comercial de este tipo puede tener un precio de $4000 dolares.
