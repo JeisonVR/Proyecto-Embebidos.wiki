@@ -26,8 +26,8 @@ Usando comunicación vía wifi el usuario tiene el comportamiento de la potencia
 
 ***
 ## Modelo del sitema
+![bloques](https://user-images.githubusercontent.com/18532071/29152270-2c6d4ca8-7d4c-11e7-94e7-da6358f1608d.png)
 ### Bloques básicos
-
 ![basico](https://user-images.githubusercontent.com/22533525/33243928-89ffbe26-d2bc-11e7-9e9d-9b933a44361a.png)
 
 ### Funciones
@@ -50,20 +50,8 @@ El dispositivo permite caracterizar la responsividad (Curva Potencia vs Temperat
 
 ### Diseños previos
 *** 
-
-*** 
-## Prototipado y pruebas
-### Diseño de la planta
-### Consideraciones
-### Trabajos previos (Otras plantas)
-*** 
 ## Documentación
 *** 
-
-
-### Diagrama de bloques
-![bloques](https://user-images.githubusercontent.com/18532071/29152270-2c6d4ca8-7d4c-11e7-94e7-da6358f1608d.png)
-
 ### Prototipo
 
 ![embebidos](https://user-images.githubusercontent.com/22533525/29154069-31578d9a-7d57-11e7-969d-a581dcdf8c69.jpg)
