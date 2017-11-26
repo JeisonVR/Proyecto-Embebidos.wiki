@@ -50,11 +50,11 @@ Dentro de la cámara de Caracterización se procederá a controlar la temperatur
 Se utiliza el sensor de temperatura LM35 que tiene una precisión calibrada de 1 °C. Su rango de medición abarca desde -55 °C hasta 150 °C. La salida es lineal y cada grado Celcius equivale a 10 mV. Para mayor información, consultar la Hoja de Datos (Datasheet): [LM35](http://www.ti.com/lit/ds/symlink/lm35.pdf)
 
    + Actuadores:
+       - Resistencias de Potencias: Son elementos con la forma de tizas blancas duras, que se oponen al paso de corriente. Cuando la corriente es alta, disipan energía en forma de calor. Debido a esta característica, se utilizan para aumentar la temperatura en la Cáma de Caracterización.
+
        - Ventilador: Se utiliza un ventilador alimentado por 12 voltios de 18 vatios de potencias, para disminuir la temperatura de la Cámara de Caracterización. El ventilador es similar al de la siguiente imagen:
 
 ![red](http://www.conectrolinformatica.com/2160-1914-thickbox/ventilador-de-caja-12v-dc-014a-konig-120x120x25-mm-3-pines-.jpg)
-
-       - Resistencias de Potencias: Son elementos con la forma de tizas blancas duras, que se oponen al paso de corriente. Cuando la corriente es alta, disipan energía en forma de calor. Debido a esta característica, se utilizan para aumentar la temperatura en la Cáma de Caracterización.
 
 * Placa de desarrollo: Se utiliza una placa que integra un microcontrolador STM32F100 y una Onion Omega 2+. La Onion Omega 2+ es un computador Linux diseñado especificamente para contruir aplicaciones cenectadas por Hardware. Para utilizar esta placa se utiliza el entorno de desarrollo ChibiOs.
 
