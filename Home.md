@@ -3,6 +3,10 @@
 
 Se pretende desarrollar un sistema  económico de  caracterización para sensores de temperatura ópticos, de funcionamiento remoto que reporte el estado en tiempo real.
 
+##INTEGRANTES:
+Juan Pablo Cañon Robayo
+Oscar Martínez Rodríguez 
+Jeison Julian Vargas
 
 ### Aplicación
 
@@ -15,11 +19,10 @@ Los sensores FBG (Rejilla de fibra de Bragg) están diseñados para su uso en ap
 * Multiplexación: Muchos sensores y pocos cables.
 * Versatilidad: Tamaño pequeño, largas distancias y detectar muchas propiedades de un sistema.
 
-## ¿De qué trata el proyecto?
 
-Debido a que los sensores FBG son sensibles a cambios de temperatura y tensión, se pretende crear una cámara que permita caracterizar el sensor ante cambios de temperatura. La principal motivación es desarrollar un dispositivo económico, ya que un sistema comercial de este tipo puede tener un precio de $4000 dolares.
+Este proyecto implementa una cámara con temperatura controlada para la caracterización de sensores FBG de forma económica
 
-![red](https://user-images.githubusercontent.com/22533525/29154070-33a205a8-7d57-11e7-8939-33fca7585b63.jpg)
+![esquema](https://user-images.githubusercontent.com/18532071/33242447-3636c53c-d2a3-11e7-93da-e6158064d908.png)
 
 Usando comunicación vía wifi el usuario puede ver en tiempo real la característica potencia óptica vs el cambio en temperatura de forma controlada o por barrido. Lo anterior se lleva a cabo usando la propiedad de los sensores FBG (Fiber Bragg Grating) de cambiar la longitud de onda reflejada en concordancia con la variación de temperatura en el ambiente, al tener control de la temperatura a la que se somete el sensor es posible determinar su responsividad.
 
