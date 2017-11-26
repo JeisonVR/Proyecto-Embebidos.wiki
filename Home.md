@@ -56,12 +56,13 @@ Se utiliza el sensor de temperatura LM35 que tiene una precisión calibrada de 1
 
        + Resistencias de Potencias: Son elementos que se oponen al paso de corriente. Cuando la corriente es alta, disipan energía en forma de calor. Debido a esta característica, se utilizan para aumentar la temperatura en la Cáma de Caracterización.
 
-* Placa de desarrollo: Una placa de desarrollo de Hardware es un dispositivo que integra Se utiliza una placa que integra un microcontrolador STM32F100 y una Onion Omega 2+.
-La Onion Omega 2+ es un computador Linux diseñado especificamente para contruir aplicaciones cenectadas por Hardware.
+* Placa de desarrollo: Una placa de desarrollo de Hardware es un dispositivo que integra Se utiliza una placa que integra un microcontrolador STM32F100 y una Onion Omega 2+. La Onion Omega 2+ es un computador Linux diseñado especificamente para contruir aplicaciones cenectadas por Hardware. Para utilizar esta placa se utiliza el entorno de desarrollo ChibiOs.
 
 * Alimentación: Para alimentar el sistema se utiliza el cargador de un computador que proporciona un voltaje de 19 voltios y una corriente máxima de 4 amperios.
 
 ### Funciones
+
+El dispositivo permite caracterizar la responsividad (Curva Potencia vs Temperatura) de cualquier sensor FBG
 ### Restricciones
 
 *** 
