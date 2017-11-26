@@ -1,5 +1,5 @@
 ![header](https://user-images.githubusercontent.com/18532071/33242515-3861b1ae-d2a4-11e7-8edb-1747362d0f8b.jpg)
-# **Validación de sensores de temperatura por FBG**
+# **Validación de sensores de temperatura FBG**
 
 Se pretende desarrollar un sistema  económico de  caracterización para sensores de temperatura ópticos, de funcionamiento remoto que reporte el estado en tiempo real.
 
