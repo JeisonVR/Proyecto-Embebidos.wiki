@@ -3,8 +3,6 @@
 Se pretende desarrollar un sistema  económico de  caracterización para sensores de temperatura ópticos, de funcionamiento remoto que reporte el estado en tiempo real.
 
 
-![Esquema General](/home/jp/Documentos/proyecto.png)
-
 ### Aplicación
 
 Los sensores FBG (Rejilla de fibra de Bragg) están diseñados para su uso en aplicaciones de medición e instrumentación.
@@ -30,15 +28,28 @@ Usando comunicación vía wifi el usuario puede ver en tiempo real la caracterí
 ***
 ## ¿Cómo funciona nuestro proyecto?
 
-Lo anterior se realizará por medio de un barrido en temperatura sobre el sensor, obteniendo así en cada una la potencia de la señal óptica reflejada por el sensor.
+Se realiza un barrido controlado de la temperatura de la "Cámara de Caracterización" y se registra el comportamiento del sensor. Adicionalmente se registra la potencia de un detector de luz conectado a la fibra óptica. La idea es obtener una gráfica de Potencia contra Temperatura. Esta gráfica permite ver el comportamiento de la fibra al aumentar la temperatura y como se desplaza la frecuencia de funcionamiento. La potencia en el Detector de luz (Fotodetector) aumenta a medida que aumenta la frecuencia de funcionamiento de la fibra óptica, debido a los cambios de temperatura.
+
+
 
 
 ## Especificaciones del sistema
 ### Elementos del sistema
-* Cámara de Caracterización
-*
+* Cámara de Caracterización: 
+   + Sensor:
+Se utiliza el sensor de temperatura LM35 que es un sensor de temperatura con una precisión calibrada de 1 °C. Su rango de medición abarca desde -55 °C hasta 150 °C. La salida es lineal y cada grado Celcius equivale a 10 mV. La conexión se realiza de la siguiente forma:
+
+
+Para mayor información, consultar la Hoja de Datos (Datasheet): [LM35](http://www.ti.com/lit/ds/symlink/lm35.pdf)
+
+   + Actuadores:
+   + 
+* Placa de desarrollo
+* Alimentación
+
+### Funciones
 ### Restricciones
-### Funciones encontradas
+
 *** 
 ## Modelo del sitema
 ### Bloques básicos
