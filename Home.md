@@ -7,6 +7,8 @@ Se pretende desarrollar un sistema  económico de  caracterización para sensore
 
 Los sensores FBG (Rejilla de fibra de Bragg) están diseñados para su uso en aplicaciones de medición e instrumentación su principio de funcionamiento se basa en la variación de la longitud de onda reflejada cuando el la fibra es sometida a cambios de tensión o temperatura.
 
+![fbg](https://user-images.githubusercontent.com/18532071/33242541-b96dc274-d2a4-11e7-97a9-bf50244af882.png)
+
 ### Ventajas de los sensores FBG [1]
 
 * Longevidad: Resistente a los rayos, la corrosión, EMI (Interferencia electromagnética).
