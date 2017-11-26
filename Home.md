@@ -1,16 +1,13 @@
 ![](https://www.teledynedalsa.com/images/imaging/fiberopticheader.jpg)
-# **Validación de sensores de temperatura por FBG**
+# **Validación de sensores de temperatura FBG**
 
 Se pretende desarrollar un sistema  económico de  caracterización para sensores de temperatura ópticos, de funcionamiento remoto que reporte el estado en tiempo real.
 
 
 ### Aplicación
 
-Los sensores FBG (Rejilla de fibra de Bragg) están diseñados para su uso en aplicaciones de medición e instrumentación.
-Estos son los elementos fundamentales sobre los que se basan la mayoría de los sensores de fibra óptica.
-Cuando la fibra donde se encuentra el FBG está expuesta a la tensión o la temperatura, la frecuencia de la luz a la que funciona cambia y es por esto que es importante caracterizarlos en estas dos variables para observar que tanto cambia su comportamiento.
-Los FBG se usan en aplicaciones que van desde experimentos básicos hasta la construcción de transductores complejos que contienen uno o más FBG. [1]
-
+Los sensores FBG (Rejilla de fibra de Bragg) están diseñados para su uso en aplicaciones de medición e instrumentación, su principio de funcionamiento consiste en la variación en longitud de onda que las rejillas reflejan cuando son expuestas a cambios en tensión o temperatura.
+![fbg](https://user-images.githubusercontent.com/18532071/33242298-8b75f188-d2a0-11e7-86e6-ec1c6721b19a.png)
 ### Ventajas de los sensores FBG [1]
 
 * Longevidad: Resistente a los rayos, la corrosión, EMI (Interferencia electromagnética).
@@ -30,7 +27,6 @@ Usando comunicación vía wifi el usuario puede ver en tiempo real la caracterí
 ## ¿Cómo funciona nuestro proyecto?
 
 Se realiza un barrido controlado de la temperatura de la "Cámara de Caracterización" y se registra el comportamiento del sensor. Adicionalmente se registra la potencia de un detector de luz conectado a la fibra óptica. La idea es obtener una gráfica de Potencia contra Temperatura. Esta gráfica permite ver el comportamiento de la fibra al aumentar la temperatura y como se desplaza la frecuencia de funcionamiento. La potencia en el Detector de luz (Fotodetector) aumenta a medida que aumenta la frecuencia de funcionamiento de la fibra óptica, debido a los cambios de temperatura.
-
 
 
 
