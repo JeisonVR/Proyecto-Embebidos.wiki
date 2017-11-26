@@ -30,33 +30,6 @@ Usando comunicación vía wifi el usuario tiene el comportamiento de la potencia
 ### Bloques básicos
 ![basico](https://user-images.githubusercontent.com/22533525/33243928-89ffbe26-d2bc-11e7-9e9d-9b933a44361a.png)
 
-### Funciones
-
-El dispositivo permite caracterizar la responsividad (Curva Potencia vs Temperatura) de cualquier sensor FBG. Para esto la Cámara de Caracterización de Temperatura está diseñada de forma que es fácil colocar el sensor en la posición para realizar las mediciones.
-#### Procedimiento
-+ Es necesario que se abra la tapa superior del dispositivo.
-+ A continuación se abre el tubo de material PVC, por la parte donde se encuentra el ventilador.
-+ Se coloca el sensor FBG, entre las resistencias cerca al sensor.
-+ Se cierra el tubo.
-+ Se cierra la caja de caracterización. 
-
-### Restricciones
-+ Debido a que la Cámara de caracterización usa resistencias de potencia, las mediciones se realizan a intervalos relativamente largos de tiempo, pudiendose demorar unos cuantos minutos. Además el calentamiento de las resistencias no es uniforme, lo que hace que se pueda gastar más tiempo en llegar a determinada temperatura.
-+ 
-+
-
-*** 
-
-
-### Diseños previos
-*** 
-## Documentación
-*** 
-### Prototipo
-
-![embebidos](https://user-images.githubusercontent.com/22533525/29154069-31578d9a-7d57-11e7-969d-a581dcdf8c69.jpg)
-
-
 ***
 ## REFERENCIAS
 1. Fiber Bragg Grating, OS1100. Disponible en: [http://www.micronoptics.com/](http://www.micronoptics.com/wp-content/uploads/2017/07/os1100-1.pdf)
