@@ -21,7 +21,7 @@ Los FBG se usan en aplicaciones que van desde experimentos básicos hasta la con
 
 Debido a que los sensores FBG son sensibles a cambios de temperatura y tensión, se pretende crear una cámara que permita caracterizar el sensor ante cambios de temperatura. La principal motivación es desarrollar un dispositivo económico, ya que un sistema comercial de este tipo puede tener un precio de $4000 dolares.
 
-![red](https://user-images.githubusercontent.com/22533525/29154070-33a205a8-7d57-11e7-8939-33fca7585b63.jpg)
+![red](https://user-images.githubusercontent.com/22533525/33242509-2a0dba26-d2a4-11e7-9fdf-034a88bf3038.png)
 
 Usando comunicación vía wifi el usuario puede ver en tiempo real la característica potencia óptica vs el cambio en temperatura y su cambio en el tiempo, lo que hace posible determinar su responsividad.
 
