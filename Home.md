@@ -17,13 +17,12 @@ Basan su principio de funcionamiento en la variación de la longitud de onda que
 * Multiplexación: Muchos sensores y pocos cables.
 * Versatilidad: Tamaño pequeño, largas distancias y detectar muchas propiedades de un sistema.
 
-## ¿De qué trata el proyecto?
+## 
+Este proyecto consta de una recámara controlada que permite observar la  nformación del FBG y de un sensor externo que permite caracterizar a responsividad del fbg ante cambios de temperatura. 
 
-Debido a que los sensores FBG son sensibles a cambios de temperatura y tensión, se pretende crear una cámara que permita caracterizar el sensor ante cambios de temperatura. La principal motivación es desarrollar un dispositivo económico, ya que un sistema comercial de este tipo puede tener un precio de $4000 dolares.
+![esquema](https://user-images.githubusercontent.com/18532071/33245377-0437908e-d2d5-11e7-912a-15f25b67f0f6.png)
 
-![red](https://user-images.githubusercontent.com/22533525/33242509-2a0dba26-d2a4-11e7-9fdf-034a88bf3038.png)
-
-Usando comunicación vía wifi el usuario puede ver en tiempo real la característica potencia óptica vs el cambio en temperatura y su cambio en el tiempo, lo que hace posible determinar su responsividad.
+Usando comunicación vía wifi el usuario tiene el comportamiento de la potencia óptica con el cambio en temperatura y su variación en el tiempo.
 
 ***
 ## ¿Cómo funciona nuestro proyecto?
