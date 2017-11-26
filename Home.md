@@ -36,9 +36,13 @@ Se realiza un barrido controlado de la temperatura de la "Cámara de Caracteriza
 ## Especificaciones del sistema
 ### Elementos del sistema
 
+El sistema se compone básicamente de 3 etapas. En la primera un LASER envía una señal (Luz) a través de un cable de Fibra Óptica hacia la Cámara de Caracterización de Temperatura donde se reflejará una parte. Esta parte de luz reflejada llega al Circulador que permite desviar la luz hacia un detector (Fotodetector) para medir la potencia y posteriormente obtener la gráfica de interés, Potencia vs. Temperatura.
+
 ![red](https://user-images.githubusercontent.com/22533525/33242500-1e960f18-d2a4-11e7-8250-b4a9aa32e0fc.png)
 
 * Cámara de Caracterización:
+
+Dentro de la cámara de Caracterización se procederá a controlar la temperatura del ambiente haciendo uso de resistencias de potencia (Para aumentar la temperatura) y un ventilador (Para disminuir la temperatura). La cámara se aisla termicamente usando un recubrimiento de poliestireno expandido (Más conocido en Colombia como ICOPOR), para evitar que factores externos modifiquen la medición..
 
 ![red](https://user-images.githubusercontent.com/22533525/33242510-2c0b4af0-d2a4-11e7-8f74-8dff54bb18ec.png)
 
