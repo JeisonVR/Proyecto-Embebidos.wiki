@@ -20,7 +20,7 @@ Basan su principio de funcionamiento en la variación de la longitud de onda que
 ## 
 Este proyecto consta de una recámara controlada que permite observar la  nformación del FBG y de un sensor externo que permite caracterizar a responsividad del fbg ante cambios de temperatura. 
 
-![esquema](https://user-images.githubusercontent.com/18532071/33245377-0437908e-d2d5-11e7-912a-15f25b67f0f6.png)
+![esquema](https://user-images.githubusercontent.com/18532071/33245426-b06aeaa4-d2d5-11e7-8389-4e6e56d71af3.png)
 
 Usando comunicación vía wifi el usuario tiene el comportamiento de la potencia óptica con el cambio en temperatura y su variación en el tiempo.
 
