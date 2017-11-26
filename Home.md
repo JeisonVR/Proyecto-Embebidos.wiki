@@ -80,6 +80,7 @@ El dispositivo permite caracterizar la responsividad (Curva Potencia vs Temperat
 ## Modelo del sitema
 ### Bloques básicos
 
+![basico](https://user-images.githubusercontent.com/22533525/33243928-89ffbe26-d2bc-11e7-9e9d-9b933a44361a.png)
 
 ### Diseños previos
 *** 
