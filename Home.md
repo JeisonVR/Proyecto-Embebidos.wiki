@@ -43,11 +43,7 @@ Se realiza un barrido controlado de la temperatura de la "Cámara de Caracteriza
 ![red](https://user-images.githubusercontent.com/22533525/33242510-2c0b4af0-d2a4-11e7-8f74-8dff54bb18ec.png)
 
    + Sensor:
-Se utiliza el sensor de temperatura LM35 que es un sensor de temperatura con una precisión calibrada de 1 °C. Su rango de medición abarca desde -55 °C hasta 150 °C. La salida es lineal y cada grado Celcius equivale a 10 mV. La conexión se realiza de la siguiente forma:
-
-![red](https://user-images.githubusercontent.com/22533525/33242508-2817c932-d2a4-11e7-90f9-e6b167444209.png)
-
-Para mayor información, consultar la Hoja de Datos (Datasheet): [LM35](http://www.ti.com/lit/ds/symlink/lm35.pdf)
+Se utiliza el sensor de temperatura LM35 que tiene una precisión calibrada de 1 °C. Su rango de medición abarca desde -55 °C hasta 150 °C. La salida es lineal y cada grado Celcius equivale a 10 mV. Para mayor información, consultar la Hoja de Datos (Datasheet): [LM35](http://www.ti.com/lit/ds/symlink/lm35.pdf)
 
    + Actuadores:
        + Ventilador: Se utiliza un ventilador alimentado por 12 voltios de 18 vatios de potencias, para disminuir la temperatura de la Cámara de Caracterización. El ventilador es similar al de la siguiente imagen:
@@ -56,8 +52,10 @@ Para mayor información, consultar la Hoja de Datos (Datasheet): [LM35](http://w
 
        + Resistencias de Potencias: Son elementos que se oponen al paso de corriente. Cuando la corriente es alta, disipan energía en forma de calor. Debido a esta característica, se utilizan para aumentar la temperatura en la Cáma de Caracterización.
 
-* Placa de desarrollo
-* Alimentación: Para alimentar el sistema se utiliza
+* Placa de desarrollo: Una placa de desarrollo de Hardware es un dispositivo que integra Se utiliza una placa que integra un microcontrolador STM32F100 y una Onion Omega 2+.
+La Onion Omega 2+ es un computador Linux diseñado especificamente para contruir aplicaciones cenectadas por Hardware.
+
+* Alimentación: Para alimentar el sistema se utiliza el cargador de un computador que proporciona un voltaje de 19 voltios y una corriente máxima de 4 amperios.
 
 ### Funciones
 ### Restricciones
