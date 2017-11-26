@@ -52,13 +52,12 @@ Para mayor información, consultar la Hoja de Datos (Datasheet): [LM35](http://w
    + Actuadores:
        + Ventilador: Se utiliza un ventilador alimentado por 12 voltios de 18 vatios de potencias, para disminuir la temperatura de la Cámara de Caracterización. El ventilador es similar al de la siguiente imagen:
 
-![red]()
-
+![red](http://www.conectrolinformatica.com/2160-1914-thickbox/ventilador-de-caja-12v-dc-014a-konig-120x120x25-mm-3-pines-.jpg)
 
        + Resistencias de Potencias: Son elementos que se oponen al paso de corriente. Cuando la corriente es alta, disipan energía en forma de calor. Debido a esta característica, se utilizan para aumentar la temperatura en la Cáma de Caracterización.
-   + 
+
 * Placa de desarrollo
-* Alimentación
+* Alimentación: Para alimentar el sistema se utiliza
 
 ### Funciones
 ### Restricciones
