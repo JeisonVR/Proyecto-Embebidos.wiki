@@ -23,7 +23,7 @@ Debido a que los sensores FBG son sensibles a cambios de temperatura y tensión,
 
 ![red](https://user-images.githubusercontent.com/22533525/29154070-33a205a8-7d57-11e7-8939-33fca7585b63.jpg)
 
-Usando comunicación vía wifi el usuario puede ver en tiempo real la característica potencia óptica vs el cambio en temperatura de forma controlada o por barrido. Lo anterior se lleva a cabo usando la propiedad de los sensores FBG (Fiber Bragg Grating) de cambiar la longitud de onda reflejada en concordancia con la variación de temperatura en el ambiente, al tener control de la temperatura a la que se somete el sensor es posible determinar su responsividad.
+Usando comunicación vía wifi el usuario puede ver en tiempo real la característica potencia óptica vs el cambio en temperatura y su cambio en el tiempo, lo que hace posible determinar su responsividad.
 
 ***
 ## ¿Cómo funciona nuestro proyecto?
