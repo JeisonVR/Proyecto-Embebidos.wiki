@@ -2,9 +2,20 @@
 
 Se pretende desarrollar un sistema  económico de  caracterización para sensores de temperatura ópticos, de funcionamiento remoto que reporte el estado en tiempo real.
 
-***
-## Aplicación
-*** 
+### Aplicación
+
+Los sensores FBG (Rejilla de fibra de Bragg) están diseñados para su uso en aplicaciones de medición e instrumentación.
+Estos son los elementos fundamentales sobre los que se basan la mayoría de los sensores de fibra óptica.
+Cuando la fibra donde se encuentra el FBG está expuesta a la tensión o la temperatura, la frecuencia de la luz a la que funciona cambia y es por esto que es importante caracterizarlos en estas dos variables para observar que tanto cambia su comportamiento.
+Los FBG se usan en aplicaciones que van desde experimentos básicos hasta la construcción de transductores complejos que contienen uno o más FBG. [1]
+
+### Ventajas de los sensores FBG [1]
+
+* Longevidad: Resistente a los rayos, la corrosión, EMI (Interferencia electromagnética).
+* Pasivo: Sin peligro de chispas.
+* Multiplexación: Muchos sensores y pocos cables.
+* Versatilidad: Tamaño pequeño, largas distancias y detectar muchas propiedades de un sistema.
+
 ## Especificaciones del sistema
 ### Elementos del sistema
 ### Restricciones
@@ -47,4 +58,5 @@ Lo anterior se realizará por medio de un barrido en temperatura sobre el sensor
 
 ***
 ## REFERENCIAS
-1. National Instruments, Fundamentos de la Detección Óptica FBG. Disponible en: [http://www.ni.com](http://www.ni.com/white-paper/11821/es/)
+1. Fiber Bragg Grating, OS1100. Disponible en: [http://www.micronoptics.com/](http://www.micronoptics.com/wp-content/uploads/2017/07/os1100-1.pdf)
+2. National Instruments, Fundamentos de la Detección Óptica FBG. Disponible en: [http://www.ni.com](http://www.ni.com/white-paper/11821/es/)
