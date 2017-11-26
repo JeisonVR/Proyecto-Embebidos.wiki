@@ -1,17 +1,15 @@
-![](https://www.teledynedalsa.com/images/imaging/fiberopticheader.jpg)
-# **Validación de sensores de temperatura FBG**
+# **Validación de sensores de temperatura por FBG**
 
 Se pretende desarrollar un sistema  económico de  caracterización para sensores de temperatura ópticos, de funcionamiento remoto que reporte el estado en tiempo real.
 
-##INTEGRANTES:
-Juan Pablo Cañon Robayo
-Oscar Martínez Rodríguez 
-Jeison Julian Vargas
 
 ### Aplicación
 
-Los sensores FBG (Rejilla de fibra de Bragg) están diseñados para su uso en aplicaciones de medición e instrumentación, su principio de funcionamiento consiste en la variación en longitud de onda que las rejillas reflejan cuando son expuestas a cambios en tensión o temperatura.
-![fbg](https://user-images.githubusercontent.com/18532071/33242298-8b75f188-d2a0-11e7-86e6-ec1c6721b19a.png)
+Los sensores FBG (Rejilla de fibra de Bragg) están diseñados para su uso en aplicaciones de medición e instrumentación.
+Estos son los elementos fundamentales sobre los que se basan la mayoría de los sensores de fibra óptica.
+Cuando la fibra donde se encuentra el FBG está expuesta a la tensión o la temperatura, la frecuencia de la luz a la que funciona cambia y es por esto que es importante caracterizarlos en estas dos variables para observar que tanto cambia su comportamiento.
+Los FBG se usan en aplicaciones que van desde experimentos básicos hasta la construcción de transductores complejos que contienen uno o más FBG. [1]
+
 ### Ventajas de los sensores FBG [1]
 
 * Longevidad: Resistente a los rayos, la corrosión, EMI (Interferencia electromagnética).
@@ -19,10 +17,11 @@ Los sensores FBG (Rejilla de fibra de Bragg) están diseñados para su uso en ap
 * Multiplexación: Muchos sensores y pocos cables.
 * Versatilidad: Tamaño pequeño, largas distancias y detectar muchas propiedades de un sistema.
 
+## ¿De qué trata el proyecto?
 
-Este proyecto implementa una cámara con temperatura controlada para la caracterización de sensores FBG de forma económica
+Debido a que los sensores FBG son sensibles a cambios de temperatura y tensión, se pretende crear una cámara que permita caracterizar el sensor ante cambios de temperatura. La principal motivación es desarrollar un dispositivo económico, ya que un sistema comercial de este tipo puede tener un precio de $4000 dolares.
 
-![esquema](https://user-images.githubusercontent.com/18532071/33242447-3636c53c-d2a3-11e7-93da-e6158064d908.png)
+![red](https://user-images.githubusercontent.com/22533525/29154070-33a205a8-7d57-11e7-8939-33fca7585b63.jpg)
 
 Usando comunicación vía wifi el usuario puede ver en tiempo real la característica potencia óptica vs el cambio en temperatura de forma controlada o por barrido. Lo anterior se lleva a cabo usando la propiedad de los sensores FBG (Fiber Bragg Grating) de cambiar la longitud de onda reflejada en concordancia con la variación de temperatura en el ambiente, al tener control de la temperatura a la que se somete el sensor es posible determinar su responsividad.
 
@@ -30,6 +29,7 @@ Usando comunicación vía wifi el usuario puede ver en tiempo real la caracterí
 ## ¿Cómo funciona nuestro proyecto?
 
 Se realiza un barrido controlado de la temperatura de la "Cámara de Caracterización" y se registra el comportamiento del sensor. Adicionalmente se registra la potencia de un detector de luz conectado a la fibra óptica. La idea es obtener una gráfica de Potencia contra Temperatura. Esta gráfica permite ver el comportamiento de la fibra al aumentar la temperatura y como se desplaza la frecuencia de funcionamiento. La potencia en el Detector de luz (Fotodetector) aumenta a medida que aumenta la frecuencia de funcionamiento de la fibra óptica, debido a los cambios de temperatura.
+
 
 
 
@@ -43,6 +43,10 @@ Se utiliza el sensor de temperatura LM35 que es un sensor de temperatura con una
 Para mayor información, consultar la Hoja de Datos (Datasheet): [LM35](http://www.ti.com/lit/ds/symlink/lm35.pdf)
 
    + Actuadores:
+       + Ventilador: Se utiliza un ventilador alimentado por 12 voltios de 18 vatios de potencias, para disminuir la temperatura de la Cámara de Caracterización. El ventilador es similar al de la siguiente imagen:
+
+
+       + Resistencias de Potencias: Son elementos que se oponen al paso de corriente. Cuando la corriente es alta, disipan energía en forma de calor. Debido a esta característica, se utilizan para aumentar la temperatura en la Cáma de Caracterización.
    + 
 * Placa de desarrollo
 * Alimentación
