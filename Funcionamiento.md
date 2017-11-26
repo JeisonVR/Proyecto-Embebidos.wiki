@@ -22,10 +22,23 @@ Se utiliza el sensor de temperatura LM35 que tiene una precisión calibrada de 1
    + Actuadores:
        - Resistencias de Potencias: Son elementos con la forma de tizas blancas duras, que se oponen al paso de corriente. Cuando la corriente es alta, disipan energía en forma de calor. Debido a esta característica, se utilizan para aumentar la temperatura en la Cáma de Caracterización.
 
-       - Ventilador: Se utiliza un ventilador alimentado por 12 voltios de 18 vatios de potencias, para disminuir la temperatura de la Cámara de Caracterización. El ventilador es similar al de la siguiente imagen:
-
-![red](http://www.conectrolinformatica.com/2160-1914-thickbox/ventilador-de-caja-12v-dc-014a-konig-120x120x25-mm-3-pines-.jpg)
+       - Ventilador: Se utiliza un ventilador alimentado por 12 voltios de 18 vatios de potencias, para disminuir la temperatura de la Cámara de Caracterización. 
 
 * Placa de desarrollo: Se utiliza una placa que integra un microcontrolador STM32F100 y una Onion Omega 2+. La Onion Omega 2+ es un computador Linux diseñado especificamente para contruir aplicaciones cenectadas por Hardware. Para utilizar esta placa se utiliza el entorno de desarrollo ChibiOs.
 
 * Alimentación: Para alimentar el sistema se utiliza el cargador de un computador que proporciona un voltaje de 19 voltios y una corriente máxima de 4 amperios.
+
+### Funciones
+
+El dispositivo permite caracterizar la responsividad (Curva Potencia vs Temperatura) de cualquier sensor FBG. Para esto la Cámara de Caracterización de Temperatura está diseñada de forma que es fácil colocar el sensor en la posición para realizar las mediciones.
+#### Procedimiento
++ Es necesario que se abra la tapa superior del dispositivo.
++ A continuación se abre el tubo de material PVC, por la parte donde se encuentra el ventilador.
++ Se coloca el sensor FBG, entre las resistencias cerca al sensor.
++ Se cierra el tubo.
++ Se cierra la caja de caracterización. 
+
+### Restricciones
++ Debido a que la Cámara de caracterización usa resistencias de potencia, las mediciones se realizan a intervalos relativamente largos de tiempo, pudiendose demorar unos cuantos minutos. Además el calentamiento de las resistencias no es uniforme, lo que hace que se pueda gastar más tiempo en llegar a determinada temperatura.
++ 
++
