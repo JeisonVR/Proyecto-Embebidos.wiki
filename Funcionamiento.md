@@ -1,9 +1,7 @@
-#FUNCIONAMIENTO
-
-Se realiza un barrido controlado de la temperatura de la "Cámara de Caracterización" y se registra el comportamiento del sensor. Adicionalmente se registra la potencia de un detector de luz conectado a la fibra óptica. La idea es obtener una gráfica de Potencia contra Temperatura. Esta gráfica permite ver el comportamiento de la fibra al aumentar la temperatura y como se desplaza la frecuencia de funcionamiento. La potencia en el Detector de luz (Fotodetector) aumenta a medida que aumenta la frecuencia de funcionamiento de la fibra óptica, debido a los cambios de temperatura.
+***
+Se realiza un barrido controlado de la temperatura de la "Cámara de Caracterización" y se registra el comportamiento del sensor. Adicionalmente se registra la potencia de un detector de luz conectado a la fibra óptica obteniendo información de la respuesta del sensor a la temperatura.
 
 ![red](https://user-images.githubusercontent.com/22533525/33242506-24d9e2fa-d2a4-11e7-999b-fa7f6b859a09.png)
-
 
 ## Especificaciones del sistema
 ### Elementos del sistema
