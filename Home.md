@@ -25,6 +25,10 @@ Este proyecto consta de una recámara controlada que permite observar la  nforma
 Usando comunicación vía wifi el usuario tiene el comportamiento de la potencia óptica con el cambio en temperatura y su variación en el tiempo.
 
 ***
+## Modelo del sitema
+### Bloques básicos
+
+![basico](https://user-images.githubusercontent.com/22533525/33243928-89ffbe26-d2bc-11e7-9e9d-9b933a44361a.png)
 
 ### Funciones
 
@@ -42,10 +46,7 @@ El dispositivo permite caracterizar la responsividad (Curva Potencia vs Temperat
 +
 
 *** 
-## Modelo del sitema
-### Bloques básicos
 
-![basico](https://user-images.githubusercontent.com/22533525/33243928-89ffbe26-d2bc-11e7-9e9d-9b933a44361a.png)
 
 ### Diseños previos
 *** 
