@@ -5,9 +5,10 @@ Se pretende desarrollar un sistema  económico de  caracterización para sensore
 
 ### Aplicación
 
-Los sensores FBG (Rejilla de fibra de Bragg) están diseñados para su uso en aplicaciones de medición e instrumentación su principio de funcionamiento se basa en la variación de la longitud de onda reflejada cuando el la fibra es sometida a cambios de tensión o temperatura.
-
-![fbg](https://user-images.githubusercontent.com/18532071/33242541-b96dc274-d2a4-11e7-97a9-bf50244af882.png)
+Los sensores FBG (Rejilla de fibra de Bragg) están diseñados para su uso en aplicaciones de medición e instrumentación.
+Estos son los elementos fundamentales sobre los que se basan la mayoría de los sensores de fibra óptica.
+Cuando la fibra donde se encuentra el FBG está expuesta a la tensión o la temperatura, la frecuencia de la luz a la que funciona cambia y es por esto que es importante caracterizarlos en estas dos variables para observar que tanto cambia su comportamiento.
+Los FBG se usan en aplicaciones que van desde experimentos básicos hasta la construcción de transductores complejos que contienen uno o más FBG. [1]
 
 ### Ventajas de los sensores FBG [1]
 
@@ -29,12 +30,18 @@ Usando comunicación vía wifi el usuario puede ver en tiempo real la caracterí
 
 Se realiza un barrido controlado de la temperatura de la "Cámara de Caracterización" y se registra el comportamiento del sensor. Adicionalmente se registra la potencia de un detector de luz conectado a la fibra óptica. La idea es obtener una gráfica de Potencia contra Temperatura. Esta gráfica permite ver el comportamiento de la fibra al aumentar la temperatura y como se desplaza la frecuencia de funcionamiento. La potencia en el Detector de luz (Fotodetector) aumenta a medida que aumenta la frecuencia de funcionamiento de la fibra óptica, debido a los cambios de temperatura.
 
-
+![red](https://user-images.githubusercontent.com/22533525/33242506-24d9e2fa-d2a4-11e7-999b-fa7f6b859a09.png)
 
 
 ## Especificaciones del sistema
 ### Elementos del sistema
-* Cámara de Caracterización: 
+
+![red](https://user-images.githubusercontent.com/22533525/33242500-1e960f18-d2a4-11e7-8250-b4a9aa32e0fc.png)
+
+* Cámara de Caracterización:
+
+![red](https://user-images.githubusercontent.com/22533525/33242510-2c0b4af0-d2a4-11e7-8f74-8dff54bb18ec.png)
+
    + Sensor:
 Se utiliza el sensor de temperatura LM35 que es un sensor de temperatura con una precisión calibrada de 1 °C. Su rango de medición abarca desde -55 °C hasta 150 °C. La salida es lineal y cada grado Celcius equivale a 10 mV. La conexión se realiza de la siguiente forma:
 
@@ -44,6 +51,8 @@ Para mayor información, consultar la Hoja de Datos (Datasheet): [LM35](http://w
 
    + Actuadores:
        + Ventilador: Se utiliza un ventilador alimentado por 12 voltios de 18 vatios de potencias, para disminuir la temperatura de la Cámara de Caracterización. El ventilador es similar al de la siguiente imagen:
+
+![red]()
 
 
        + Resistencias de Potencias: Son elementos que se oponen al paso de corriente. Cuando la corriente es alta, disipan energía en forma de calor. Debido a esta característica, se utilizan para aumentar la temperatura en la Cáma de Caracterización.
@@ -57,6 +66,8 @@ Para mayor información, consultar la Hoja de Datos (Datasheet): [LM35](http://w
 *** 
 ## Modelo del sitema
 ### Bloques básicos
+
+
 ### Diseños previos
 *** 
 ## Arquitectura del sistema
