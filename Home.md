@@ -25,39 +25,6 @@ Este proyecto consta de una recámara controlada que permite observar la  nforma
 Usando comunicación vía wifi el usuario tiene el comportamiento de la potencia óptica con el cambio en temperatura y su variación en el tiempo.
 
 ***
-## ¿Cómo funciona nuestro proyecto?
-
-Se realiza un barrido controlado de la temperatura de la "Cámara de Caracterización" y se registra el comportamiento del sensor. Adicionalmente se registra la potencia de un detector de luz conectado a la fibra óptica. La idea es obtener una gráfica de Potencia contra Temperatura. Esta gráfica permite ver el comportamiento de la fibra al aumentar la temperatura y como se desplaza la frecuencia de funcionamiento. La potencia en el Detector de luz (Fotodetector) aumenta a medida que aumenta la frecuencia de funcionamiento de la fibra óptica, debido a los cambios de temperatura.
-
-![red](https://user-images.githubusercontent.com/22533525/33242506-24d9e2fa-d2a4-11e7-999b-fa7f6b859a09.png)
-
-
-## Especificaciones del sistema
-### Elementos del sistema
-
-El sistema se compone básicamente de 3 etapas. En la primera un LASER envía una señal (Luz) a través de un cable de Fibra Óptica hacia la Cámara de Caracterización de Temperatura donde se reflejará una parte. Esta parte de luz reflejada llega al Circulador que permite desviar la luz hacia un detector (Fotodetector) para medir la potencia y posteriormente obtener la gráfica de interés, Potencia vs. Temperatura.
-
-![red](https://user-images.githubusercontent.com/22533525/33242500-1e960f18-d2a4-11e7-8250-b4a9aa32e0fc.png)
-
-* Cámara de Caracterización:
-
-Dentro de la cámara de Caracterización se procederá a controlar la temperatura del ambiente haciendo uso de resistencias de potencia (Para aumentar la temperatura) y un ventilador (Para disminuir la temperatura). La cámara se aisla termicamente usando un recubrimiento de poliestireno expandido (Más conocido en Colombia como ICOPOR), para evitar que factores externos modifiquen la medición..
-
-![red](https://user-images.githubusercontent.com/22533525/33242510-2c0b4af0-d2a4-11e7-8f74-8dff54bb18ec.png)
-
-   + Sensor:
-Se utiliza el sensor de temperatura LM35 que tiene una precisión calibrada de 1 °C. Su rango de medición abarca desde -55 °C hasta 150 °C. La salida es lineal y cada grado Celcius equivale a 10 mV. Para mayor información, consultar la Hoja de Datos (Datasheet): [LM35](http://www.ti.com/lit/ds/symlink/lm35.pdf)
-
-   + Actuadores:
-       - Resistencias de Potencias: Son elementos con la forma de tizas blancas duras, que se oponen al paso de corriente. Cuando la corriente es alta, disipan energía en forma de calor. Debido a esta característica, se utilizan para aumentar la temperatura en la Cáma de Caracterización.
-
-       - Ventilador: Se utiliza un ventilador alimentado por 12 voltios de 18 vatios de potencias, para disminuir la temperatura de la Cámara de Caracterización. El ventilador es similar al de la siguiente imagen:
-
-![red](http://www.conectrolinformatica.com/2160-1914-thickbox/ventilador-de-caja-12v-dc-014a-konig-120x120x25-mm-3-pines-.jpg)
-
-* Placa de desarrollo: Se utiliza una placa que integra un microcontrolador STM32F100 y una Onion Omega 2+. La Onion Omega 2+ es un computador Linux diseñado especificamente para contruir aplicaciones cenectadas por Hardware. Para utilizar esta placa se utiliza el entorno de desarrollo ChibiOs.
-
-* Alimentación: Para alimentar el sistema se utiliza el cargador de un computador que proporciona un voltaje de 19 voltios y una corriente máxima de 4 amperios.
 
 ### Funciones
 
