@@ -1,4 +1,4 @@
-# ¿Que es y como funciona un sensor FBG?
+# ¿Qué es y cómo funciona un sensor FBG?
 
 ![](http://img.directindustry.com/images_di/photo-g/101517-3948053.jpg)
 
