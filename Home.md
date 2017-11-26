@@ -1,3 +1,4 @@
+![](https://www.teledynedalsa.com/images/imaging/fiberopticheader.jpg)
 # **Validación de sensores de temperatura por FBG**
 
 Se pretende desarrollar un sistema  económico de  caracterización para sensores de temperatura ópticos, de funcionamiento remoto que reporte el estado en tiempo real.
