@@ -28,17 +28,8 @@ Luego se decidió que las resistencia se colocarán de forma circular alrededor 
 
 
 
-### Prototipo
+### Trabajos previos (Otras plantas)
+### Prototipo desarrollado
 
-![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24099008_1761786987167810_1449887375_n.jpg?oh=312c6b5b0ac5e805de74d49250b1251b&oe=5A1DFF4B)
 
-![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24099807_1761786887167820_698917784_n.jpg?oh=11797f86716b00fb7aa6298ed1917015&oe=5A1E5C8D)
-
-![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24133594_1761786993834476_2117424428_n.jpg?oh=06313ad05321f6708ab3159b7b1f8f28&oe=5A1E33C8)
-
-![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24135286_1761786893834486_1742096828_n.jpg?oh=6c355f2c13fea89cc43aa1312029352f&oe=5A1E0D68)
-
-![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24135671_1761786977167811_1956312011_n.jpg?oh=459974938c39e17df947e567100452ca&oe=5A1F3B03)
-
-![]()
 
