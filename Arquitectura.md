@@ -4,7 +4,8 @@
 ![arquitectura](https://user-images.githubusercontent.com/18532071/33246697-9f0edc2e-d2e5-11e7-829b-fa23c7fda220.png)
  
 ## Periféricos
-+Serial: Comunicación STM32f100 - Onion 
+
++ Serial: Comunicación STM32f100 - Onion 
 
 ![serial](https://user-images.githubusercontent.com/18532071/33246269-8d88ea9e-d2e0-11e7-94f5-ef4822d5e455.png)
 
