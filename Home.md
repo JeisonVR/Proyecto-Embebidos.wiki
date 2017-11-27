@@ -3,11 +3,11 @@
 
 Se pretende desarrollar un sistema  económico de  caracterización para sensores de temperatura ópticos, de funcionamiento remoto que reporte el estado en tiempo real.
 
-Este proyecto consta de una recámara controlada que permite observar la información del FBG y de un sensor externo que permite caracterizar la Responsividad (Potencia vs Temperatura) del FBG ante cambios de temperatura. 
+Este proyecto consta de una recámara controlada que permite observar la información de un un FBG y de un sensor externo que permite caracterizar la Responsividad (Potencia vs Temperatura) de sensores de Fibra Óptica. 
 
 ![esquema](https://user-images.githubusercontent.com/18532071/33245426-b06aeaa4-d2d5-11e7-8389-4e6e56d71af3.png)
 
-Usando comunicación vía wifi el usuario obtiene el comportamiento de la potencia óptica con el cambio en temperatura y su variación en el tiempo.
+Usando comunicación vía wifi el usuario obtiene el comportamiento de la potencia óptica con el cambio en temperatura y  tiempo.
 
 ### Aplicación
 
