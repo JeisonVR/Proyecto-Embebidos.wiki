@@ -13,7 +13,9 @@
 
 ![pwm](https://user-images.githubusercontent.com/18532071/33246085-915691b4-d2de-11e7-94f8-7df19375b17e.png)
 
-+ SPI: (Serial Peripheral Interface) es un protocolo de comunicación. Se conforma de una línea de reloj, dato entrante, dato saliente y un pin de chip select, que conecta o desconecta la operación del dispositivo con el que uno desea comunicarse. Este periférico es utilizado para operar la fuente del LASER conectado a la Fibra Óptica.
++ SPI: (Serial Peripheral Interface) protocolo de comunicación utilizado para operar la fuente del LÁSER conectado a la Fibra Óptica.
+
+![seleccion_027](https://user-images.githubusercontent.com/18532071/33246756-92a32e26-d2e6-11e7-91e4-10176864b01b.png)
 
 +Serial: Comunicación STM32f100 - Onion 
 
