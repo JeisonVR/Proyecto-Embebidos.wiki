@@ -32,9 +32,11 @@ Usando comunicación vía wifi el usuario tiene el comportamiento de la potencia
 
 ![basico](https://user-images.githubusercontent.com/22533525/33243928-89ffbe26-d2bc-11e7-9e9d-9b933a44361a.png)
 Esquema básico de conexión del proyecto incluyendo los dispositivos usados y sus conexiones.
+
 ### Flujo de información
 
-A continuación se muestra el flujo de información en el proyecto. 
+A continuación se muestra el flujo de información en el proyecto. En primer lugar se conecta la fibra óptica al LASER con el circulador y se deposita en la Recámara de Caracterización. Luego la placa de desarrollo (STM+Onion) toma la información de el sensor de temperatura dentro de la Recamara (Variable temperatura) y del Detector de Luz (Variable Potencia). A continuación la placa de desarrollo envía esta información hacia el computador. Todo esto se realiza al mismo tiempo que la placa controla los actuadores (Resistencias de potencia y ventilador) usando la información que toma del sensor de temperatura.
+
 ![bloques](https://user-images.githubusercontent.com/18532071/29152270-2c6d4ca8-7d4c-11e7-94e7-da6358f1608d.png)
 El usuario interactúa desde su computador por medio de wifi.
 
