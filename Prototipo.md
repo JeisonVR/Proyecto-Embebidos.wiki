@@ -22,6 +22,10 @@ Además se planteó el uso de resistencia embobinada, pero se descartó debido a
 
 * Disminuir temperatura: Se observó que la forma más fácil de disminuir la temperatura es usar un ventilador. Además se escogió uno que funcionara con voltajes DC para trabajar en conjunto con las resistencias de potencia sin la necesidad de involucrar circuitos de potencia AC. Se buscó además que el ventilador tuviera un puerto para conectar un PWM y controlar la potencia de éste directamente desde la Placa de Desarrollo.
 
+Luego se decidió que las resistencia se colocarán de forma circular alrededor de la Fibra Óptica para otener una temperatura lo más homogenea posible. Se colocarón tres pares de resistencias espaciadas 120 grados entre si. Además se posicionó el sensor lo más cerca posible l lugar donde iría la Fibra Óptica para para obtener la temperatura más cercana al sensor. También se colocó el ventilador cerca a la fibra óptica. A continuación se observa la vista laterla de la configuración.
+
+![esquema2](https://user-images.githubusercontent.com/22533525/33248737-8c53222a-d2f4-11e7-8de7-6c6130a53478.png)
+
 
 
 ### Trabajos previos (Otras plantas)
