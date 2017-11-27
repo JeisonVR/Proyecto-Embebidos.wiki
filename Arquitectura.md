@@ -13,7 +13,7 @@
 
 ![adc](https://user-images.githubusercontent.com/18532071/33245989-672ff926-d2dd-11e7-9c21-d29668a4ced0.png)
 
-+ PWM: La Modulación con Pulsos (PWM) es una modulación se utiliza un para variar la potencia del ventilador y la corriente que calienta las resistencias, de modo que 0% de PWM es mínima potencia en el ventilador y 100% de PWM es máxima potencia.
++ PWM: La Modulación con Pulsos (PWM) es un tipo de modulación se utilizará para variar la potencia del ventilador y la corriente que calienta las resistencias, de modo que 0% de PWM es mínima potencia y 100% de PWM es máxima potencia, en estos elementos.
 
 ![pwm](https://user-images.githubusercontent.com/18532071/33246085-915691b4-d2de-11e7-94f8-7df19375b17e.png)
 
