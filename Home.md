@@ -1,6 +1,10 @@
 ![header](https://user-images.githubusercontent.com/18532071/33242515-3861b1ae-d2a4-11e7-8edb-1747362d0f8b.jpg)
 # **Validación de sensores de temperatura FBG**
 ***
+Juan Pablo Cañón Robayo
+Jeison Julian Vargas Rojas
+Oscar Alberto MartinezRodriguez
+***
 Se pretende desarrollar un sistema  económico de  caracterización para sensores de temperatura ópticos, de funcionamiento remoto que reporte el estado en tiempo real.
 
 Este proyecto consta de una recámara controlada que permite observar la información de un un FBG y de un sensor externo que permite caracterizar la Responsividad (Potencia vs Temperatura) de sensores de Fibra Óptica. 
