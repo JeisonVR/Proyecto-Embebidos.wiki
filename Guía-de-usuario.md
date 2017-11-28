@@ -15,8 +15,10 @@
 * Dónde encontrar más ayuda, y datos de contacto
 ***
 ## Introducción
-
-
+aaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaa
+aaaaaaaaaaaa
+aaaaaaaaaaaa
 
 ## Descripción del sistema y su finalidad
 
@@ -28,7 +30,7 @@ Usando comunicación wifi el usuario obtiene el comportamiento de la potencia ó
 
 El proyecto hace uso de sensores de Fibra Óptica por lo que en primer lugar es necesario tener las nociones básicas acerca de esta tecnología usada ampliamente en comunicaciones.
 
-###¿Qué es fibra óptica?
+### ¿Qué es fibra óptica?
 La fibra óptica se compone de filamentos de vidrio, aunque algunas veces se pueden encontrar de plástico. La forma de enviar información a través de la fibra óptica es a través de haces de luz, los cuales viajan dentro de ella. En telecomunicaciones, es el medio de transmisión más utilizado gracias a la gran capacidad que tiene de enviar información, ya que a través de un hilo de fibra óptica se pueden enviar millones de bits por segundo (bps) y acceder a servicios de manera simultánea con gran velocidad y calidad.
 
 ### ¿Por qué se usa?
@@ -49,14 +51,15 @@ Linuxno es el producto de una compañia, pero un número de compañias y grupos 
 De hecho, el sistema Linux es un componente central, que se ramifica en muchos productos diferentes. Se llaman distribuciones.
 Las distribuciones cambian completamente la apariencia de Linux. Van desde sistemas completos grandes y totalmente compatibles (respaldados por empresas) a sistemas ligeros que caben en una memoria USB o que funcionan con computadores viejos (a menudo desarrolladas por voluntarios).
 Linux no es más difícil de usar que Windows y tiene muchas más capacidades, además del hecho de que es posible instalar Linux junto con Windows en el mismo computador. Solo lleva unos cuantos minutos familiarizarse con una distribución como las que recomendamos a los recién llegados, que vienen con muchos programas instalados. Algunas de las distribuciones de Linux más usadas son:
-
-    * [Mint](https://linuxmint.com/): Sistema con una apariencia muy similar a la de Windows, por lo que es sencillo familiarizarse
-    * [Ubuntu](https://www.ubuntu.com/)
-    * [Fedora](https://getfedora.org/es/)
+* [Mint](https://linuxmint.com/): Sistema con una apariencia muy similar a la de Windows, por lo que es sencillo familiarizarse
+* [Ubuntu](https://www.ubuntu.com/)
+* [Fedora](https://getfedora.org/es/)
 
 #### Software asociado necesario
 
-Es
+Es necesario instalar en el equipo ["Sourcery CodeBench"](https://sourcery.mentor.com/GNUToolchain/release2635) que es un conjunto de utilidades, librerias y compiladores entre otras cosas, que permiten operar el dispositivo.
+
+
 
 ### Mecanismo para acceder al sistema
 ## Instalación y configuración
