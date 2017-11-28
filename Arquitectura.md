@@ -7,11 +7,11 @@
 
 + Serial: Comunicación STM32f100 - Onion 
 
-![serial](https://user-images.githubusercontent.com/18532071/33246269-8d88ea9e-d2e0-11e7-94f5-ef4822d5e455.png)
+![per2](https://user-images.githubusercontent.com/22533525/33346239-ffe21e58-d45c-11e7-976d-c95d9c22dea9.png)
 
 + ADC: Un convertidor análogo a digital (ADC) 
 
-![adc](https://user-images.githubusercontent.com/18532071/33245989-672ff926-d2dd-11e7-9c21-d29668a4ced0.png)
+![per1](https://user-images.githubusercontent.com/22533525/33346236-ff0fc12e-d45c-11e7-898c-549e7cb3d5d0.png)
 
 + PWM: La Modulación con Pulsos (PWM) es un tipo de modulación se utilizará para variar la potencia del ventilador y la corriente que calienta las resistencias, de modo que 0% de PWM es mínima potencia y 100% de PWM es máxima potencia, en estos elementos.
 
