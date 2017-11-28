@@ -13,8 +13,9 @@
 
 Los sensores eléctricos han sido por décadas el mecanismo estándar para medir fenómenos físicos y mecánicos. A pesar de su presencia, estos sensores tienen limitaciones como pérdidas de potencia y susceptibilidad a ser afectados por interferencia (ruido) electromagnética. La detección de fibra óptica es una excelente solución ante estos retos, usando luz en lugar de electricidad y fibra óptica estándar en lugar de cable de cobre. [ref](http://www.ni.com/white-paper/11821/es/)
 
-La enorme cantidad de innovación en las últimas dos décadas en la optoelectrónica y las industrias de comunicación por fibra óptica ha reducido significativamente los precios en los componentes ópticos y han mejorado la calidad. Los sensores de fibra óptica e instrumentos se han movido de las aplicaciones de investigación experimental en el laboratorio a un amplio uso y aplicabilidad en aplicaciones en campo como monitoreo de condición estructural.
+![](https://ecurrent.fit.edu/files/2015/10/fiber_optics-e1446003378411.jpg)
 
+La enorme cantidad de innovación en las últimas dos décadas en la optoelectrónica y las industrias de comunicación por fibra óptica ha reducido significativamente los precios en los componentes ópticos y han mejorado la calidad. Los sensores de fibra óptica e instrumentos se han movido de las aplicaciones de investigación experimental en el laboratorio a un amplio uso y aplicabilidad en aplicaciones en campo como monitoreo de condición estructural.
 
 ## Descripción del sistema y su finalidad
 
