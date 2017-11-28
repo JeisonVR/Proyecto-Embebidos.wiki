@@ -1,10 +1,57 @@
-## Índice
+# Índice
 
 * Descripción del sistema y su finalidad
     * Requisitos previos necesarios para usar el sistema
         * Conocimientos mínimos del usuario
-        * Requisitos técnicos previos
+    * Requisitos técnicos previos
             * Capacidades técnicas mínimas del equipo
             * Software asociado necesario
         * Mecanismo para acceder al sistema
 * Instalación y configuración
+
+# Descripción del sistema y su finalidad
+
+
+## Requisitos previos necesarios para usar el sistema
+## Conocimientos mínimos del usuario
+### Programación
+
+Se necesita tener conocimientos de programación básica, debido a que el Código de Programación del proyecto es Open Source, por lo que es posible que el usuario utilice, modifique o mejore el código para está aplicación u otras necesidades.
+
+El Código de Programación compartido en esta Wiki está escrito en lenguaje C y lenguaje Python, que aunque requieren cierto conocimiento, no es estrictamente necesario si se conoce el Funcionamiento del Dispositivo en esencia.
+
+# Requisitos técnicos previos
+## Capacidades técnicas mínimas del equipo
+
+### [Linux](https://www.getgnulinux.org/es/linux/)
+Linux es un Sistema Operativo, una una gran pieza de software que maneja un computador. Es similar a Microsoft Windows, per es enteramente libre.
+Linuxno es el producto de una compañia, pero un número de compañias y grupos de personas contribuyen con él. 
+De hecho, el sistema Linux es un componente central, que se ramifica en muchos productos diferentes. Se llaman distribuciones.
+Las distribuciones cambian completamente la apariencia de Linux. Van desde sistemas completos grandes y totalmente compatibles (respaldados por empresas) a sistemas ligeros que caben en una memoria USB o que funcionan con computadores viejos (a menudo desarrolladas por voluntarios).
+Linux no es más difícil de usar que Windows y tiene muchas más capacidades, además del hecho de que es posible instalar Linux junto con Windows en el mismo computador. Solo lleva unos cuantos minutos familiarizarse con una distribución como las que recomendamos a los recién llegados, que vienen con muchos programas instalados. Algunas de las distribuciones de Linux más usadas son:
+* [Mint](https://linuxmint.com/): Sistema con una apariencia muy similar a la de Windows, por lo que es sencillo familiarizarse
+* [Ubuntu](https://www.ubuntu.com/)
+* [Fedora](https://getfedora.org/es/)
+
+### Software asociado necesario
+
+Es necesario instalar en el equipo ["Sourcery CodeBench"](https://sourcery.mentor.com/GNUToolchain/release2635) que es un conjunto de utilidades, librerias y compiladores entre otras cosas, que permiten operar el dispositivo.
+
+Para instalarlo se debe ingresar a la página web de Mentor Graphics["Sourcery CodeBench Lite 2013.11-24 for ARM EABI"](https://sourcery.mentor.com/GNUToolchain/release2635) y descargar:
+
+* IA32 GNU/Linux Installer
+
+Luega hay que dirigirse a la carpeta dónde se descargó y teclear en la consola de Linux:
+
+```txt
+sh nombre_del_archivo.bin
+```
+Lo cuál abrirá el Asistente Gráfico para instalarlo.
+
+
+### Mecanismo para acceder al sistema
+## Instalación y configuración
+## Principales funciones del sistema (Funciones básicas)
+## Posibles errores o problemas que pueden surgir
+## Preguntas frecuentes.
+## Dónde encontrar más ayuda, y datos de contacto
