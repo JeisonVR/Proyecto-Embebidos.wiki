@@ -133,9 +133,10 @@ La documentación acerca de esta tarjeta puede ser encontrada en: [https://docs.
 
 ### [STM32F100](http://www.st.com/en/microcontrollers/stm32f100rb.html#sw-tools-scroll)
 
+Los microcontroladores STM32F100 incorporan el núcleo RISC ARM®Cortex®-M3 de 32 bits de alto rendimiento que funciona a una frecuencia de 24 MHz, memorias integradas de alta velocidad (memoria Flash de hasta 128 Kbytes y SRAM de hasta 8 Kbytes), y una amplia gama de periféricos mejorados. Todos los dispositivos ofrecen interfaces de comunicación estándar (hasta dos I2C, dos SPI, un HDMI CEC y hasta tres USART), un ADC de 12 bits, dos DAC de 12 bits, hasta seis temporizadores de 16 bits de uso general y un temporizador PWM de control avanzado.
+
+Estas características hacen que estos microcontroladores sean adecuados para una amplia gama de aplicaciones, como control de aplicaciones e interfaces de usuario, equipos médicos y portátiles, periféricos de PC y juegos, plataformas GPS, aplicaciones industriales, PLC, inversores, impresoras, escáneres, sistemas de alarma y video  intercomunicadores.
 
 [Datasheet STM32F100](http://www.st.com/content/ccc/resource/technical/document/datasheet/dd/87/fd/2a/fb/3f/48/5c/CD00251732.pdf/files/CD00251732.pdf/jcr:content/translations/en.CD00251732.pdf)
-
-
 
 ## Mecanismo para acceder al sistema
