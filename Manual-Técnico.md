@@ -9,7 +9,7 @@
     * Mecanismo para acceder al sistema
 * Instalación y configuración
 
-# Descripción del sistema y su finalidad
+## Descripción del sistema y su finalidad
 
 
 ## Requisitos previos necesarios para usar el sistema
@@ -25,8 +25,11 @@ El Código de Programación compartido en esta Wiki está escrito en lenguaje C 
 
 ### [Linux](https://www.getgnulinux.org/es/linux/)
 Linux es un Sistema Operativo, una una gran pieza de software que maneja un computador. Es similar a Microsoft Windows, per es enteramente libre.
-Linuxno es el producto de una compañia, pero un número de compañias y grupos de personas contribuyen con él. 
+Linux no es el producto de una compañia, pero un número de compañias y grupos de personas contribuyen con él. 
 De hecho, el sistema Linux es un componente central, que se ramifica en muchos productos diferentes. Se llaman distribuciones.
+
+![](https://www.linuxadictos.com/wp-content/uploads/Mejores-Distribuciones-Linux-2012.jpg)
+
 Las distribuciones cambian completamente la apariencia de Linux. Van desde sistemas completos grandes y totalmente compatibles (respaldados por empresas) a sistemas ligeros que caben en una memoria USB o que funcionan con computadores viejos (a menudo desarrolladas por voluntarios).
 Linux no es más difícil de usar que Windows y tiene muchas más capacidades, además del hecho de que es posible instalar Linux junto con Windows en el mismo computador. Solo lleva unos cuantos minutos familiarizarse con una distribución como las que recomendamos a los recién llegados, que vienen con muchos programas instalados. Algunas de las distribuciones de Linux más usadas son:
 * [Mint](https://linuxmint.com/): Sistema con una apariencia muy similar a la de Windows, por lo que es sencillo familiarizarse
