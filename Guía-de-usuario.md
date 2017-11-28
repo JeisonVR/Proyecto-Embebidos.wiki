@@ -7,7 +7,7 @@
 * Funciones del sistema
 * Funcionamiento
 * Posibles errores o problemas que pueden surgir
-* Preguntas frecuentes.
+* Preguntas frecuentes
 * Dónde encontrar más ayuda, y datos de contacto
 ***
 ## Introducción
@@ -49,12 +49,52 @@ El dispositivo permite caracterizar la responsividad (Curva Potencia vs Temperat
 
 ## Funcionamiento
 
-+ Es necesario que se abra la tapa superior del dispositivo.
-+ A continuación se abre el tubo de material PVC, por la parte donde se encuentra el ventilador.
-+ Se coloca el sensor FBG, entre las resistencias cerca al sensor.
-+ Se cierra el tubo.
-+ Se cierra la caja de caracterización.
+Desde el computador:
++ Abra la Interfaz Gráfica. En esta se podrá visualizar tres gráficas. En las dos primeras se podrar ver la potencia del fotodetector y la Temperatura en la Recámara de Caracterización. La tercera gráfica corresponde a la Responsibidad del sensor (Potencia vs Temperatura). Adicionalmente se observa un icono azul que debe encender y apagar en el momento en que se realice la conexión.
++ Ejecutar el archivo queejecuta el servidor en el computador. Para esto abra una terminal de Linux en donde tenga el archivo "server.py" y escriba:
 
-## Posibles errores o problemas que pueden surgir
+```txt
+python server.py
+```
+
+Desde La Recámara de caracterización:
++ Es necesario ubicar la fibra ótica en posición antes de energizar la Recámara de Caracterización.
++ Abra la tapa superior de la Recámara.
++ A continuación se abre el tubo negro de material PVC, por la parte donde se encuentra un pequeño ventilador.
++ Ubique la fibra óptica de modo que el sensor FBG quede ubicado en el centro del dispositivo, entre las resistencias (Prismas Blancos) cerca al sensor (Rectángulo pequeño negro).
++ Los extremos de la fibra óptica deben salir por las ranuras ubicadas en los costados laterales.
++ Cierre la tapa del tuvo negro verificando que los extremos de la fibra encaje en las cunetas metaĺicas.
++ Cierre la tapa superior de la Recámara de Caraterización.
++ A continuación se debe conectar el cable de alimentación a la red de energía eléctrica. 
++ Conectese a la red Wifi del dispositivo. Estaa se llama "Omega-37AD" y la contraseña es "12345678"
++ Espere tres minutos a que la Recámara de Caracterización reconozca la red Wifi.
++ El dispositivo que realiza las mediciones y envío de datos al computador funciona de manera automática en el momento que se conecta a wifi.
++ Observe la información medida en las gráficas vistas desde el computador.
++ Para apagar el sistema desenergice el dispositivo y espere a que la recámara de Caracterización se nfrie ya que en el proceso de medición puede haber altas temperaturas que pueden provocar quemaduras.
++ Retire la fibra óptica.
+
 ## Preguntas frecuentes
-## Dónde encontrar más ayuda, y datos de contacto
+
+* ¿No me aparece la red Wifi "Omega-37AD" en mi computador?
+Espere unos minutos y verifique de nuevo. Si aún no aparece, desconecte la alimentación y vuelva a conectar. Si despues de esto no se conecta, desactive la red wifi de su computador y vuelva a conectar.
+* ¿No me puedo conectar a internet mientras está funcionando el dispositivo?
+Debido a que la Recámara de Caracterización genera su propia red Wifi para conectarse inalámbricamente con el computador del usuario, no se puede hacer conexióń a otra red Wifi mientras el dispositivo está en funcionamiento.
+* ¿Puedo quitar el icopor?
+Depende. El Icopor de la Recámara de Caracterización permite mantener la temperatura en el interior de maner a uniforme, por lo que suuso es obligatorio mientras el dispositivo esté en funcionamiento. Otra solución en caso de que el material esté desgastado por el uso, es posible cambiarlo por otro material termoaislante como por ejemplo lámina de corcho.
+* ¿Cómo se en que parte de la fibra óptica está el sensor?
+La Fibra óptica con el sensor de temperatura tiene dos márcas de color diferente al resto. En la mitad de estas dos másrcas se encuentra el sensor FBG por lo que deber colocar esta sección lo más cerca posible al sensor de temperatura (Pequeño rectángulo negro)
+* ¿Qué pasa si quiero cambiar la tarjeta?
+Si desea cambiar la tarjeta para cambiarla por otra de mejores prestaciones o para hacer mantenimiento es posible retirar la parte interna de la cámara. Antes de realizar cualquier operación verifique que el dispositivo está desenergizado de la red de alimentación eléctrica. A continuación retire las paredes termoaislantes y luego el bloque con el tubo negro donde se deposita la fibra óptica, en dónde se encuentra el sensor. El sensor y otras conexiones van hacia la tarjeta por lo que es necesario retirar esta sección con cuidado.
+* ¿Cómo activo el proceso de medición?
+El proceso de medición se activa de manera automática cuando se conecta el computador a la red Wifi del dispositivo. Usted debería poder visualizar los datos en la interfaz gráfica.
+
+* ¿Me conecto a la red wifi pero no hay mediciones en la pantalla?
+En primer lugar verifique que el sistema se encuentra conectado a la red de alimentación eléctrica. Verifique que no se ha desconectado la red Wifi de la Recámara de Caracterización o reinicie el dispositivo. En caso de no presentarse solución, contacte a los desarrolladores para recibir soporte.
+
+## Datos de contacto
+
+En caso de requerirse mantenimiento del dispositivo, puede contactarse directamente con los desarrolladores del proyecto. Los correos de contacto son:
+
+* Juan Pablo Cañón Robayo (jpcanonr@unal.edu.co)
+* Jeison Julián Vargas Rojas (jejvargasro@unal.edu.co)
+* Oscar Alberto Martinez Rodriguez (osamartinezro@unal.edu.co)
