@@ -9,10 +9,15 @@ Los componentes de ChibiOS están disponibles bajo licencias de código abierto,
 
 Pagina Oficial: [http://www.chibios.org/dokuwiki/doku.php](http://www.chibios.org/dokuwiki/doku.php)
 
-## ChibiOS Technical Wiki
+## [ChibiOS Technical Wiki](http://wiki.chibios.org/dokuwiki/doku.php?id=start)
+Esta wiki es la principal fuente de contenido técnico relacionado con ChibiOS.  En ella se encuentra información que ayudará a entender qué es ChibiOS/RT y qué ofrece en un mundo con productos similares.
+En esta, se encontrará información como:
 
+* Documentación y guías
+* Descargas 
+* Soporte
 
-Además cuenta con el trabajo de páginas hermanas como "[Play Embedded](http://www.playembedded.org/blog/en/)", "[STMicroelectronics](http://www.st.com/content/st_com/en.html)", "[WolfSSL](https://www.wolfssl.com/)" y "[µGFX](https://ugfx.io/)":
+ChibiOS cuenta además con el trabajo colaborativo con páginas hermanas como "[Play Embedded](http://www.playembedded.org/blog/en/)", "[STMicroelectronics](http://www.st.com/content/st_com/en.html)", "[WolfSSL](https://www.wolfssl.com/)" y "[µGFX](https://ugfx.io/)":
 
 ## Play Embedded
 Se puede encontrar recursos útiles para comenzar con los sistemas integrados: también se proporcionan medios, ejemplos y descripciones precisas. Este recurso está muy centrado en ChibiOS con muchos ejemplos, videos y guías.
@@ -24,8 +29,3 @@ Ejemplos útiles para la realización del proyecto:
 * [A close look to ChibiOS demos for STM32](http://www.playembedded.org/blog/en/2017/08/24/demos-chibios-stm32/)
 * [From 0 to STM32](http://www.playembedded.org/blog/en/2017/07/17/from-0-to-stm32/)
 
-
- 
-
-***
-## Referencias
