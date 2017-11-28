@@ -58,7 +58,7 @@ static const ADCConversionGroup adcgrpcfg5 = {
 ```
 Del aparte de código anterior, se destaca la especificación del número de canales del ADC en una constante llamada ADC_NUM_CHANNELS (definida previamente), además de los canales de muestreo en la línea correspondiente   SQR3, los cuales fueron definidos en base a las funciones predeterminadas de los pines de conexión del STM32.  
 
-#### adcStartConversion 
+#### adcStart y adcStartConversion 
 ```C
 adcStart(&ADCD1, NULL);
 adcStartConversion(&ADCD1, &adcgrpcfg5, (adcsample_t*) samples, ADC_BUF_DEPTH);
