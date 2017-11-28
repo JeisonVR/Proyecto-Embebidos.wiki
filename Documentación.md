@@ -30,5 +30,10 @@ Ejemplos útiles para la realización del proyecto:
 
 ## Periféricos utilizados:
 ### ADC
+El periférico ADC convierte una señal de entrada análoga a una señal digital de voltaje con valores de 0 a 4095, correspondientes a 0V y 5V. En éste caso, se utilizó un ADC con 2 canales de muestreo, para obtener el dato de temperatura y el de potencia reflejada por el sensor. A continuación se muestran las configuraciones y funciones más importantes del periférico implementado:
+
+#### ADCConversionGroup
+#### adcStartConversion 
+
 ### PWM-ICU
 ### Serial
