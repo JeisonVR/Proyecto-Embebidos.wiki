@@ -85,4 +85,14 @@ static PWMConfig pwmcfg2 = {
 #endif
 };
 ```
+De manera similar al  periférico ADC, se realiza un arreglo con la configuración del PWM, resaltando la frecuencia de reloj del PWM y el periodo inicial. Las funciones utilizadas para utilizar el periférico se muestran a continuación:
+```C
+pwmStart(&PWMD1, &pwmcfg);
+  pwmEnablePeriodicNotification(&PWMD1);
+  palSetPadMode(GPIOA, 8, PAL_MODE_STM32_ALTERNATE_PUSHPULL);
+  icuStart(&ICUD4, &icucfg);
+  icuStartCapture(&ICUD4);
+  icuEnableNotifications(&ICUD4);   
+```
+
 ### Serial
