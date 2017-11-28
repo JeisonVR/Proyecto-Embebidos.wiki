@@ -95,7 +95,15 @@ En esta, se encontrará información como:
 
 ## Descarga de ChibiOS
 
+ChibiOS puede ser descargado desde la página web [https://sourceforge.net/projects/chibios/](https://sourceforge.net/projects/chibios/)
 
+En la carpeta descargada se puede encontrar:
+
+* Huella de memoria pequeña, alto rendimiento, fácil de transportar, limpia y legible.
+* Arquitectura estática confiable.
+* Compatibilidad con los simuladores ARM, ARM-CM0, ARM-CM3, ARM-CM4, PowerPC, STM8, MSP430, AVR, ColdFire, H8S, Linux / Win32 / MacOS.
+* El componente HAL que hace que las aplicaciones sean portátiles en las plataformas compatibles.
+* Soporte HAL para modelos de controlador de dispositivo: Puerto Serie, ADC, CAN, DAC, EXT, GPT, I2C, I2S, ICU, MAC, MMC, PWM, RTC, SDC, SPI, UART, USB, WDG.
 
 ChibiOS cuenta además con el trabajo colaborativo con páginas hermanas como "[Play Embedded](http://www.playembedded.org/blog/en/)", "[STMicroelectronics](http://www.st.com/content/st_com/en.html)", "[WolfSSL](https://www.wolfssl.com/)" y "[µGFX](https://ugfx.io/)":
 
