@@ -117,4 +117,3 @@ Ejemplos útiles para la realización del proyecto:
 * [A close look to ChibiOS demos for STM32](http://www.playembedded.org/blog/en/2017/08/24/demos-chibios-stm32/): En este artículo se echa un vistazo profundo a los demos de ChibiOS y se explica cómo funcionan. También se ve cómo crear un nuevo proyecto y cómo modificarlo para crear aplicaciones propias.
 
 ## Mecanismo para acceder al sistema
-## Instalación y configuración
