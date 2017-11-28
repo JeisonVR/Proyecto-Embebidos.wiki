@@ -19,7 +19,7 @@ Luego se escogió que actuadores controlables se usarían para aumentar y dismin
 
 Además se planteó el uso de resistencia embobinada, pero se descartó debido a que el control requiere usar un circuito de potencia AC, siendo de mayor complejidad que en el anterior caso.
 
-![red](http://controlesyservicios.com.mx/wp-content/uploads/2014/11/Resistencias-de-control.jpg)
+![red](https://http2.mlstatic.com/D_Q_NP_995066-MLA25636734006_062017-X.jpg)
 
 * Disminuir temperatura: Se observó que la forma más fácil de disminuir la temperatura es usar un ventilador. Además se escogió uno que funcionara con voltajes DC para trabajar en conjunto con las resistencias de potencia sin la necesidad de involucrar circuitos de potencia AC. Se buscó además que el ventilador tuviera un puerto para conectar un PWM y controlar la potencia de éste directamente desde la Placa de Desarrollo.
 
