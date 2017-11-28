@@ -35,9 +35,27 @@ El periférico ADC convierte una señal de entrada análoga a una señal digital
 #### ADCConversionGroup
 En dicho arreglo se configuran los registros propios del ADC. Una explicación detallada del significado de cada uno de estos registros puede ser encontrada en [ADC in ChibiOS](https://github.com/ashfaqfarooqui/CaroloCup/wiki/ADC-in-ChibiOS). El ADCConversionGroup implementado para el funcionamiento del equipo fué el siguiente:
 
-
-
-
+```C
+/*
+* ADC conversion group.
+* Mode:        Continuous, 1 samples of 1 channels, SW triggered.
+* Channels:    IN1.
+*/
+static const ADCConversionGroup adcgrpcfg5 = {
+  FALSE,
+  ADC_NUM_CHANNELS,
+  NULL,
+  NULL,
+  0,                                 /* CR1 */
+  ADC_CR2_JEXTTRIG,                   /* CR2 */
+  0,                                 /* SMPR1 */
+  ADC_SMPR2_SMP_AN1(ADC_SAMPLE_1P5) |
+  ADC_SMPR2_SMP_AN1(ADC_SAMPLE_1P5), /* SMPR2 */
+  ADC_SQR1_NUM_CH(ADC_NUM_CHANNELS), /* SQR1 */
+  0,                                 /* SQR2 */
+  ADC_SQR3_SQ1_N(ADC_CHANNEL_IN0) | ADC_SQR3_SQ2_N(ADC_CHANNEL_IN4)    /* SQR3 */
+};
+```
 
 #### adcStartConversion 
 
