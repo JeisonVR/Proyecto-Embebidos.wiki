@@ -94,5 +94,6 @@ pwmStart(&PWMD1, &pwmcfg);
   icuStartCapture(&ICUD4);
   icuEnableNotifications(&ICUD4);   
 ```
+La función pwmStart habilita el driver 1 del PWM, pwmEnablePeriodicNotification genera un callback por cada periodo de la señal, con palSetPadMode se habilita determinado pin de salida de la STM32 como timer para el periférico ICU (Input Capture Unit), icuStart habilita el driver del ICU que captura el PWM generado con la función icuStartCapture. El periférico ICU captura el PWM generado en software, para después asignar una señal de salida del STM32. 
 
 ### Serial
