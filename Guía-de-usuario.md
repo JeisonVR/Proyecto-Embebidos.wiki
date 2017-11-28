@@ -60,6 +60,9 @@ python server.py
 Desde La Recámara de caracterización:
 + Es necesario ubicar la fibra ótica en posición antes de energizar la Recámara de Caracterización.
 + Abra la tapa superior de la Recámara.
+
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24172267_10208680639728468_2101909912_n.jpg?oh=a895c0e632113b2065ccc5417c154ecf&oe=5A1F543D)
+
 + A continuación se abre el tubo negro de material PVC, por la parte donde se encuentra un pequeño ventilador.
 + Ubique la fibra óptica de modo que el sensor FBG quede ubicado en el centro del dispositivo, entre las resistencias (Prismas Blancos) cerca al sensor (Rectángulo pequeño negro).
 + Los extremos de la fibra óptica deben salir por las ranuras ubicadas en los costados laterales.
@@ -85,6 +88,9 @@ Depende. El Icopor de la Recámara de Caracterización permite mantener la tempe
 La Fibra óptica con el sensor de temperatura tiene dos márcas de color diferente al resto. En la mitad de estas dos másrcas se encuentra el sensor FBG por lo que deber colocar esta sección lo más cerca posible al sensor de temperatura (Pequeño rectángulo negro)
 * ¿Qué pasa si quiero cambiar la tarjeta?
 Si desea cambiar la tarjeta para cambiarla por otra de mejores prestaciones o para hacer mantenimiento es posible retirar la parte interna de la cámara. Antes de realizar cualquier operación verifique que el dispositivo está desenergizado de la red de alimentación eléctrica. A continuación retire las paredes termoaislantes y luego el bloque con el tubo negro donde se deposita la fibra óptica, en dónde se encuentra el sensor. El sensor y otras conexiones van hacia la tarjeta por lo que es necesario retirar esta sección con cuidado.
+
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24171798_10208680639808470_75362684_n.jpg?oh=38ae809796b7b834e2185552065efe5b&oe=5A206B3E)
+
 * ¿Cómo activo el proceso de medición?
 El proceso de medición se activa de manera automática cuando se conecta el computador a la red Wifi del dispositivo. Usted debería poder visualizar los datos en la interfaz gráfica.
 
