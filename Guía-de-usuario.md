@@ -33,6 +33,8 @@ La fibra óptica se compone de filamentos de vidrio, aunque algunas veces se pue
 ### ¿Por qué se usa?
 Gracias a su composición, la fibra óptica permite adaptarse a diferentes tipos de condiciones geográficas, ya que el cable de fibra óptica es más liviano, lo cual permite una fácil instalación sobre redes de energía, viales y de gasoductos, entre otras, con importantes características técnicas para su funcionamiento, además, como es la inmunidad al ruido y a las interferencias electromagnéticas.
 
+![](https://www.adslzone.net/app/uploads/2017/02/fibra-optica.jpg)
+
 ## Principales funciones del sistema (Funciones básicas)
 ## Posibles errores o problemas que pueden surgir
 ## Preguntas frecuentes
