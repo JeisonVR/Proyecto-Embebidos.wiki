@@ -24,8 +24,7 @@ Se puede encontrar recursos útiles para comenzar con los sistemas integrados: t
 
 Ejemplos útiles para la realización del proyecto:
 
-* [Sampling and dimming (ADC and PWM)](http://www.playembedded.org/blog/en/2015/02/16/sampling-and-dimming/)
-* [Developing on STM32: introducing ChibiStudio](http://www.playembedded.org/blog/en/2017/08/02/developing-stm32-chibistudio/)
-* [A close look to ChibiOS demos for STM32](http://www.playembedded.org/blog/en/2017/08/24/demos-chibios-stm32/)
-* [From 0 to STM32](http://www.playembedded.org/blog/en/2017/07/17/from-0-to-stm32/)
+* [Sampling and dimming (ADC and PWM)](http://www.playembedded.org/blog/en/2015/02/16/sampling-and-dimming/): Se detalla como funcionan los Convertidores Análogo-Digital (ADC), la Modulación por Ancho de Pulsos (PWM) y cómo se pueden utilizar en aplicaciones.
+* [From 0 to STM32](http://www.playembedded.org/blog/en/2017/07/17/from-0-to-stm32/): Se explica con detalle la arquitectura ARM y los microcontroladores STM32.
+* [A close look to ChibiOS demos for STM32](http://www.playembedded.org/blog/en/2017/08/24/demos-chibios-stm32/): En este artículo se echa un vistazo profundo a los demos de ChibiOS y se explica cómo funcionan. También se ve cómo crear un nuevo proyecto y cómo modificarlo para crear aplicaciones propias.
 
