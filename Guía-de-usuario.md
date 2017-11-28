@@ -60,15 +60,17 @@ python server.py
 Desde La Recámara de caracterización:
 + Es necesario ubicar la fibra ótica en posición antes de energizar la Recámara de Caracterización.
 + Abra la tapa superior de la Recámara.
-
-![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24172267_10208680639728468_2101909912_n.jpg?oh=a895c0e632113b2065ccc5417c154ecf&oe=5A1F543D)
-
+![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24172503_1763730096973499_367330226_n.jpg?oh=4eb38f2efc37b1ed8ce9354b8de81d86&oe=5A1FFC4E)
 + A continuación se abre el tubo negro de material PVC, por la parte donde se encuentra un pequeño ventilador.
+![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24171594_1763730110306831_1517305011_n.jpg?oh=0585d788591d7f1212ea1cdefb886f91&oe=5A207545)
 + Ubique la fibra óptica de modo que el sensor FBG quede ubicado en el centro del dispositivo, entre las resistencias (Prismas Blancos) cerca al sensor (Rectángulo pequeño negro).
+![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24204942_1763730070306835_480104833_n.jpg?oh=00eeb1d95b9eade7ad7fdf7687464d12&oe=5A2078DF)
 + Los extremos de la fibra óptica deben salir por las ranuras ubicadas en los costados laterales.
+![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24204988_1763730066973502_263289379_n.jpg?oh=fdb9a2e806d15d521a87956e10314deb&oe=5A204E79)
 + Cierre la tapa del tuvo negro verificando que los extremos de la fibra encaje en las cunetas metaĺicas.
 + Cierre la tapa superior de la Recámara de Caraterización.
-+ A continuación se debe conectar el cable de alimentación a la red de energía eléctrica. 
++ A continuación se debe conectar el cable de alimentación a la red de energía eléctrica.
+![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24203561_1763730153640160_465683394_n.jpg?oh=9d151b767cc51e17d1573b2b001fe56d&oe=5A201B2D) 
 + Conectese a la red Wifi del dispositivo. Estaa se llama "Omega-37AD" y la contraseña es "12345678"
 + Espere tres minutos a que la Recámara de Caracterización reconozca la red Wifi.
 + El dispositivo que realiza las mediciones y envío de datos al computador funciona de manera automática en el momento que se conecta a wifi.
