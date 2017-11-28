@@ -41,14 +41,12 @@ This module implements a generic PWM (Pulse Width Modulation) driver.
 
 ![](http://chibios.sourceforge.net/html/dot_inline_dotgraph_14.png)
 
-### SPI Driver
+### [SPI Driver](http://chibios.sourceforge.net/html/group___s_p_i.html)
 Este módulo implementa un controlador genérico SPI (Interfaz de periféricos seriales) que permite transferencias bidireccionales y monodireccionales.
 
 #### Máquina de Estados
 ![](http://chibios.sourceforge.net/html/dot_inline_dotgraph_16.png)
 
-
-
-### cfprintf: System formatted print
+### [cfprintf](http://chibios.sourceforge.net/html/group__chprintf.html): System formatted print
 Este módulo implementa la función similar a printf () capaz de enviar datos a cualquier módulo que implemente una interfaz BaseSequentialStream. 
 
