@@ -2,13 +2,7 @@
 # Índice
 * Introducción
     * Descripción del sistema y su finalidad
-    * Requisitos previos necesarios para usar el sistema
-        * Conocimientos mínimos del usuario
-        * Requisitos técnicos previos
-            * Capacidades técnicas mínimas del equipo
-            * Software asociado necesario
-        * Mecanismo para acceder al sistema
-* Instalación y configuración
+    * Conocimientos mínimos del usuario
 * Principales funciones del sistema (Funciones básicas)
 * Posibles errores o problemas que pueden surgir
 * Preguntas frecuentes.
@@ -23,8 +17,7 @@
 Este proyecto consta de una recámara donde es posible depositar un sensor FBG de Fibra Óptica para caracterizar su Responsividad (Potencia vs Temperatura).
 Usando comunicación wifi el usuario obtiene el comportamiento de la potencia óptica con el cambio en temperatura y tiempo. Los sensores FBG (Rejilla de fibra de Bragg) están diseñados para su uso en aplicaciones de medición e instrumentación. Basan su principio de funcionamiento en la variación de la longitud de onda que refleja dependiendo los cambios de temperatura o furza sobre el sensor. Estos sensores se encuentran dentro de tramos de Fibra Óptica.
 
-## Requisitos previos necesarios para usar el sistema
-### Conocimientos mínimos del usuario
+## Conocimientos mínimos del usuario
 
 El proyecto hace uso de sensores de Fibra Óptica por lo que en primer lugar es necesario tener las nociones básicas acerca de esta tecnología usada ampliamente en comunicaciones.
 
