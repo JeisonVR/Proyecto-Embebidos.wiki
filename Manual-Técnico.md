@@ -35,9 +35,16 @@ Linux no es más difícil de usar que Windows y tiene muchas más capacidades, a
 
 ### Software asociado necesario
 
-Es necesario instalar en el equipo ["Sourcery CodeBench"](https://sourcery.mentor.com/GNUToolchain/release2635) que es un conjunto de utilidades, librerias y compiladores entre otras cosas, que permiten operar el dispositivo. Se trabaja con procesadores ARM (v. 2013.11.24 o 2011.09.49).
+Es necesario instalar en el equipo ["Sourcery CodeBench"](https://sourcery.mentor.com/GNUToolchain/release2635) que es un conjunto de utilidades, librerias y compiladores entre otras cosas, que permiten operar el dispositivo. Se trabaja con procesadores ARM (v. 2013.11.24 o 2011.09.49). Para el STM32 (Microcontrolador) no se puede utilizar las mismas herramientas de desarrollo de Linux ya que no se tiene un sistema operativo como tal.
 
 La versión es de 32 bits y hay que instalar las librerias necesarias para correr paquetes de 64 bits si es el caso.
+Esto se puede encontrar en: [https://sourcery.mentor.com/GNUToolchain/kbentry62](https://sourcery.mentor.com/GNUToolchain/kbentry62)
+
+```txt
+sudo apt-get update
+sudo apt-get install libgtk2.0-0:i386 libxtst6:i386 gtk2-engines-murrine:i386 lib32stdc++6 libxt6:i386 libdbus-glib-1-2:i386 libasound2:i386
+sudo dpkg --add-architecture i386
+```
 
 Para instalar el "Sourcery CodeBench" se debe ingresar a la página web de Mentor Graphics["Sourcery CodeBench Lite 2013.11-24 for ARM EABI"](https://sourcery.mentor.com/GNUToolchain/release2635) y descargar:
 
@@ -48,18 +55,22 @@ Luega hay que dirigirse a la carpeta dónde se descargó y teclear en la consola
 ```txt
 sh nombre_del_archivo.bin
 ```
+Para el caso de la versión v. 2013.11.24
+
+```txt
+sh arm-2013.11-24-arm-none-eabi.bin
+```
 Lo cuál abrirá el Asistente Gráfico para instalarlo. Las herramientas que serán instaladas son:
 
-* Assembler
-* Binary Utilities
-* C Library
-* Compiler
-* Debugger
-* Getting Started Guide
-* Linker
-* Math Library
-* Preprocessor
-* Profiler
+-Complete GNU Toolchain, incluyendo:
+	-CodeSourceryCommon Startup Code Sequence
+	-GNU Binary Utilities (Binutils)
+	-GNU C Compiler (GCC)
+	-GNU C++ Compiler (G++)
+	-GNU C++ Runtime Library (Libstdc++)
+	-GNU Debugger (GDB)
+	-Newlib C Library
+-Java SE Runtime Environment
 
 ### Mecanismo para acceder al sistema
 ## Instalación y configuración
