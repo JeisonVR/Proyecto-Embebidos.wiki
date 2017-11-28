@@ -66,4 +66,23 @@ adcStartConversion(&ADCD1, &adcgrpcfg5, (adcsample_t*) samples, ADC_BUF_DEPTH);
 La función adcStart habilita el driver del ADC1 con el que cuenta la STM32. Dicha función debe llamarse antes de cualquier otra función del periférico. La función adcStartConversion es la que realiza la conversión de la señal análoga de voltaje a un valor entre 0 y 4095. En dicha función se especifican el driver a utilizar, la configuración realizada en el ADCConversionGroup, el buffer donde se guardaran los datos (adcsample_t*) samples) y la cantidad de muestras por canal(ADC_BUF_DEPTH).     
 
 ### PWM-ICU
+Los periféricos PWM-ICU se utilizan para obtener señales de PWM de salida, con las cuales se controlan la  temperatura de las resistencias y la potencia del ventilador. El ciclo útil de las señales de PWM de salida se controla mediante un controlador PID implementado en C.     
+```C
+static PWMConfig pwmcfg2 = {
+  10000,                                    /* 10kHz PWM clock frequency.   */
+  10000,                                    /* Initial PWM period 1S.       */
+  pwmpcb2,
+  {
+   {PWM_OUTPUT_ACTIVE_HIGH, pwmc1cb2},
+   {PWM_OUTPUT_DISABLED, NULL},
+   {PWM_OUTPUT_DISABLED, NULL},
+   {PWM_OUTPUT_DISABLED, NULL}
+  },
+  0,
+  0,
+#if STM32_PWM_USE_ADVANCED
+  0
+#endif
+};
+```
 ### Serial
