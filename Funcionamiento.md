@@ -40,3 +40,11 @@ El dispositivo permite caracterizar la responsividad (Curva Potencia vs Temperat
 
 ### Restricciones
 Debido a que la Cámara de caracterización usa resistencias de potencia, las mediciones se realizan a intervalos relativamente largos de tiempo, pudiendose demorar unos cuantos minutos. Además el calentamiento de las resistencias no es uniforme, lo que hace que se pueda gastar más tiempo en llegar a determinada temperatura.
+
+### Antecedentes
+
+[Validación de sensores basados en redes de difracción de bragg (fbgs) para deformación y temperatura.](http://www.scielo.org.co/pdf/itec/v11n2/v11n2a07.pdf)
+Universidad Nacional de Colombia
+Universidad Politécnica de Valencia
+*Resumen:* Se determinaron los coeficientes característicos para redes de difracción de Bragg simples; usadas como sensores de  deformación y temperatura en estructuras metálicas. Diferentes experimentos fueron realizados para establecer la relación entre la longitud de onda filtrada por una red de difracción simple y la temperatura y deformación a las cuales es sometida la fibra óptica. Se compara el desempeño de los sensores ópticos contra sensores eléctricos  convencionalmente usados, bajo condiciones normales de operación de las estructuras metálicas. Se obtuvo el valor de la relación constante para valores de temperatura de 20°C a 70°C y de deformación en un rango de cero a 1800 με . Se obtuvo una mayor velocidad de respuesta en los sensores ópticos  FBG  frente  a  galgas  extensiométricas  o  termo-
+pares. Los sensores FBG muestran un mayor rango de funcionamiento  en  pruebas  de  deformación  destructivas.
