@@ -13,3 +13,4 @@ Como se observa en la imagen anterior, un sensor de rejilla de Bragg basa su fun
 ***
 ## REFERENCIAS
 1. National Instruments, Fundamentos de la Detección Óptica FBG. Disponible en: [http://www.ni.com](http://www.ni.com/white-paper/11821/es/)
+2. [¿Qué es una Red de Fibre de Bragg?](https://www.hbm.com/es/4596/que-es-una-red-de-bragg-en-fibra/)
