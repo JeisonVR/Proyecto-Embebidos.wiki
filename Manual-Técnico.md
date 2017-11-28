@@ -6,7 +6,7 @@
     * Requisitos técnicos previos
         * Capacidades técnicas mínimas del equipo
         * Software asociado necesario
-* Mecanismo para acceder al sistema
+
 ***
 ## Descripción del sistema y su finalidad
 
@@ -137,5 +137,3 @@ Los microcontroladores STM32F100 incorporan el núcleo RISC ARM®Cortex®-M3 de 
 Estas características hacen que estos microcontroladores sean adecuados para una amplia gama de aplicaciones, como control de aplicaciones e interfaces de usuario, equipos médicos y portátiles, periféricos de PC y juegos, plataformas GPS, aplicaciones industriales, PLC, inversores, impresoras, escáneres, sistemas de alarma y video  intercomunicadores.
 
 [Datasheet STM32F100](http://www.st.com/content/ccc/resource/technical/document/datasheet/dd/87/fd/2a/fb/3f/48/5c/CD00251732.pdf/files/CD00251732.pdf/jcr:content/translations/en.CD00251732.pdf)
-
-## Mecanismo para acceder al sistema
