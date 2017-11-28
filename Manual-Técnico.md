@@ -62,15 +62,15 @@ sh arm-2013.11-24-arm-none-eabi.bin
 ```
 Lo cuál abrirá el Asistente Gráfico para instalarlo. Las herramientas que serán instaladas son:
 
--Complete GNU Toolchain, incluyendo:
-	-CodeSourceryCommon Startup Code Sequence
-	-GNU Binary Utilities (Binutils)
-	-GNU C Compiler (GCC)
-	-GNU C++ Compiler (G++)
-	-GNU C++ Runtime Library (Libstdc++)
-	-GNU Debugger (GDB)
-	-Newlib C Library
--Java SE Runtime Environment
+* Complete GNU Toolchain, incluyendo:
+    * CodeSourceryCommon Startup Code Sequence
+    * GNU Binary Utilities (Binutils)
+    * GNU C Compiler (GCC)
+    * GNU C++ Compiler (G++)
+    * GNU C++ Runtime Library (Libstdc++)
+    * GNU Debugger (GDB)
+    * Newlib C Library
+* Java SE Runtime Environment
 
 ### Mecanismo para acceder al sistema
 ## Instalación y configuración
