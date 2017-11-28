@@ -3,8 +3,22 @@ Se realiza un barrido controlado de la temperatura de la "Cámara de Caracteriza
 
 ![red](https://user-images.githubusercontent.com/22533525/33242506-24d9e2fa-d2a4-11e7-999b-fa7f6b859a09.png)
 
+* Especificaciones del sistema
+    * Elementos del sistema
+        * Recámara de caracterización
+            * Sensor
+            * Actuadores
+                * Resistencias de Potencia
+                * Ventilador
+        * Placa de Desarrollo
+        * Alimentación
+    * Funciones
+    * Restricciones
+    * Antecedentes
+
 ## Especificaciones del sistema
 ### Elementos del sistema
+* Cámara de Caracterización:
 
 El sistema se compone básicamente de 3 etapas. En la primera un LASER envía una señal (Luz) a través de un cable de Fibra Óptica hacia la Cámara de Caracterización de Temperatura donde se reflejará una parte. Esta parte de luz reflejada llega al Circulador que permite desviar la luz hacia un detector (Fotodetector) para medir la potencia y posteriormente obtener la gráfica de interés, Potencia vs. Temperatura.
 
