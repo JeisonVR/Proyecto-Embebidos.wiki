@@ -1,3 +1,3 @@
-Juan Pablo Cañón
-Oscar Martínez
+Juan Pablo Cañón -
+Oscar Martínez -
 Jeison Vargas
