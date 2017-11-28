@@ -1,52 +1,31 @@
 ***
-## HAL (Capa de Abstracción de Hardware)
+# ChibiOS
 
-Configuración de HAL
+![](http://www.chibios.org/dokuwiki/lib/exe/fetch.php?cache=&media=logo.png)
 
-El archivo halconf.h contiene la configuración de alto nivel para todos los controladores compatibles con HAL. Los ajustes de bajo nivel, dependientes de la plataforma, están contenidos en el archivo mcuconf.h y se describen en los manuales de referencia de varias plataformas.
+ChibiOS es un completo entorno de desarrollo para aplicaciones integradas que incluyen RTOS, HAL, controladores de periféricos, archivos de soporte y herramientas.
+ChibiOS también integra componentes externos de código abierto para ofrecer una solución completa para dispositivos integrados.
+Los componentes de ChibiOS están disponibles bajo licencias de código abierto, GPL3 o Apache 2.0, también hay varias opciones de licencia comercial.
 
-### [ADC Driver](http://chibios.sourceforge.net/html/group___a_d_c.html)
+Pagina Oficial: [http://www.chibios.org/dokuwiki/doku.php](http://www.chibios.org/dokuwiki/doku.php)
 
-Este módulo implementa un controlador genérico ADC (convertidor analógico a digital) que admite una variedad de modos de búfer y conversión.
+## [ChibiOS Technical Wiki](http://wiki.chibios.org/dokuwiki/doku.php?id=start)
+Esta wiki es la principal fuente de contenido técnico relacionado con ChibiOS.  En ella se encuentra información que ayudará a entender qué es ChibiOS/RT y qué ofrece en un mundo con productos similares.
+En esta, se encontrará información como:
 
-#### Máquinas de Estado
+* Documentación y guías
+* Descargas 
+* Soporte
 
-![](http://chibios.sourceforge.net/html/dot_inline_dotgraph_6.png)
+ChibiOS cuenta además con el trabajo colaborativo con páginas hermanas como "[Play Embedded](http://www.playembedded.org/blog/en/)", "[STMicroelectronics](http://www.st.com/content/st_com/en.html)", "[WolfSSL](https://www.wolfssl.com/)" y "[µGFX](https://ugfx.io/)":
 
-ADC Conversion Groups:
-ADCConversionGroup es el objeto que especifica una operación de conversión física. Esta estructura contiene algunos campos estándar y varios campos dependientes de la implementación.
-Los campos estándar definen el modo CG, el número de canales que pertenecen al CG y las devoluciones de llamada opcionales.
+## Play Embedded
+Se puede encontrar recursos útiles para comenzar con los sistemas integrados: también se proporcionan medios, ejemplos y descripciones precisas. Este recurso está muy centrado en ChibiOS con muchos ejemplos, videos y guías.
 
-Funciones:
-* void adcStart (ADCDriver *adcp, const ADCConfig *config)
- Configura y activa el periférico ADC.
-* void adcStop (ADCDriver *adcp)
- Desactiva el periférico ADC.
-* void adcStartConversion (ADCDriver *adcp, const ADCConversionGroup *grpp, adcsample_t *samples, size_t depth)
- Inicia una conversión de ADC.
+Ejemplos útiles para la realización del proyecto:
 
-Variables
-ADCDriver ADCD1
- Identificador de controlador ADC1.
+* [Sampling and dimming (ADC and PWM)](http://www.playembedded.org/blog/en/2015/02/16/sampling-and-dimming/): Se detalla como funcionan los Convertidores Análogo-Digital (ADC), la Modulación por Ancho de Pulsos (PWM) y cómo se pueden utilizar en aplicaciones.
+* [From 0 to STM32](http://www.playembedded.org/blog/en/2017/07/17/from-0-to-stm32/): Se explica con detalle la arquitectura ARM y los microcontroladores STM32.
+* [A close look to ChibiOS demos for STM32](http://www.playembedded.org/blog/en/2017/08/24/demos-chibios-stm32/): En este artículo se echa un vistazo profundo a los demos de ChibiOS y se explica cómo funcionan. También se ve cómo crear un nuevo proyecto y cómo modificarlo para crear aplicaciones propias.
 
-### [PWM Driver](http://chibios.sourceforge.net/html/group___p_w_m.html)
-
-This module implements a generic PWM (Pulse Width Modulation) driver. 
-
-#### Máquina de Estados
-
-![](http://chibios.sourceforge.net/html/dot_inline_dotgraph_13.png)
-
-### [Serial Driver](http://chibios.sourceforge.net/html/group___s_e_r_i_a_l.html)
-
-![](http://chibios.sourceforge.net/html/dot_inline_dotgraph_14.png)
-
-### [SPI Driver](http://chibios.sourceforge.net/html/group___s_p_i.html)
-Este módulo implementa un controlador genérico SPI (Interfaz de periféricos seriales) que permite transferencias bidireccionales y monodireccionales.
-
-#### Máquina de Estados
-![](http://chibios.sourceforge.net/html/dot_inline_dotgraph_16.png)
-
-### [cfprintf](http://chibios.sourceforge.net/html/group__chprintf.html): System formatted print
-Este módulo implementa la función similar a printf () capaz de enviar datos a cualquier módulo que implemente una interfaz BaseSequentialStream. 
 
