@@ -1,5 +1,6 @@
 ***
 # Índice
+***
 * Introducción
     * Descripción del sistema y su finalidad
     * Conocimientos mínimos del usuario
