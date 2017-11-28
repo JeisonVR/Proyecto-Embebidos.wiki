@@ -15,6 +15,7 @@
 * Dónde encontrar más ayuda, y datos de contacto.
 ***
 # Introducción
+
     ## Descripción del sistema y su finalidad.
     ## Requisitos previos necesarios para usar el sistema:
         ### Conocimientos mínimos del usuario
