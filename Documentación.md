@@ -56,6 +56,7 @@ static const ADCConversionGroup adcgrpcfg5 = {
   ADC_SQR3_SQ1_N(ADC_CHANNEL_IN0) | ADC_SQR3_SQ2_N(ADC_CHANNEL_IN4)    /* SQR3 */
 };
 ```
+Como se observa en el aparte de código anterior, se especifican el número de canales del ADC en una constante llamada ADC_NUM_CHANNELS (definida previamente), además de los canales de muestreo en la línea correspondiente   SQR3.  
 
 #### adcStartConversion 
 
