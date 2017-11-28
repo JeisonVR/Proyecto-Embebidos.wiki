@@ -28,13 +28,3 @@ Ejemplos útiles para la realización del proyecto:
 * [From 0 to STM32](http://www.playembedded.org/blog/en/2017/07/17/from-0-to-stm32/): Se explica con detalle la arquitectura ARM y los microcontroladores STM32.
 * [A close look to ChibiOS demos for STM32](http://www.playembedded.org/blog/en/2017/08/24/demos-chibios-stm32/): En este artículo se echa un vistazo profundo a los demos de ChibiOS y se explica cómo funcionan. También se ve cómo crear un nuevo proyecto y cómo modificarlo para crear aplicaciones propias.
 
-# Elementos usados y Hoja de datos (datasheets)
-
-## Sensor de Temperatura LM35
-* Es un circuito integrado sensor de temperatura de precisión con una tensión de salida lineal proporcional a la temperatura en grados Centígrados. 
-![](https://user-images.githubusercontent.com/22533525/33242508-2817c932-d2a4-11e7-90f9-e6b167444209.png)
-* Tiene un rango de temperatura de -55 °C a 150 °C.
-* Opera con alimentación de 4 a 30 Voltios (La placa de desarrollo tiene salidas de 5 V).
-* Cuenta con una salida serial (1-wire).
-[Datasheet LM35](http://www.ti.com/lit/ds/symlink/lm35.pdf)
-
