@@ -15,7 +15,7 @@ Luego se escogió que actuadores controlables se usarían para aumentar y dismin
 
 * Subir temperatura: Se eligió usar resistencias de potencia debido a su bajo precio y la facilidad de variar el voltage que cae sobre ellas haciendo uso de un transistor.
 
-![red](https://ae01.alicdn.com/kf/HTB1SqGwRXXXXXbPXFXXq6xXFXXXo/10x-De-Cer&aacute;mica-Resistencia-Cemento-Energ&iacute;a-5-W-font-b-1-b-font-font-b-ohm.jpg)
+![red](http://suconel.com.co/home2/suconelc/public_html/images/stories/virtuemart/product/1-5.png)
 
 Además se planteó el uso de resistencia embobinada, pero se descartó debido a que el control requiere usar un circuito de potencia AC, siendo de mayor complejidad que en el anterior caso.
 
