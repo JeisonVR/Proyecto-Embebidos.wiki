@@ -4,9 +4,9 @@
     * Requisitos previos necesarios para usar el sistema
         * Conocimientos mínimos del usuario
     * Requisitos técnicos previos
-            * Capacidades técnicas mínimas del equipo
-            * Software asociado necesario
-        * Mecanismo para acceder al sistema
+        * Capacidades técnicas mínimas del equipo
+        * Software asociado necesario
+    * Mecanismo para acceder al sistema
 * Instalación y configuración
 
 # Descripción del sistema y su finalidad
@@ -35,9 +35,11 @@ Linux no es más difícil de usar que Windows y tiene muchas más capacidades, a
 
 ### Software asociado necesario
 
-Es necesario instalar en el equipo ["Sourcery CodeBench"](https://sourcery.mentor.com/GNUToolchain/release2635) que es un conjunto de utilidades, librerias y compiladores entre otras cosas, que permiten operar el dispositivo.
+Es necesario instalar en el equipo ["Sourcery CodeBench"](https://sourcery.mentor.com/GNUToolchain/release2635) que es un conjunto de utilidades, librerias y compiladores entre otras cosas, que permiten operar el dispositivo. Se trabaja con procesadores ARM (v. 2013.11.24 o 2011.09.49).
 
-Para instalarlo se debe ingresar a la página web de Mentor Graphics["Sourcery CodeBench Lite 2013.11-24 for ARM EABI"](https://sourcery.mentor.com/GNUToolchain/release2635) y descargar:
+La versión es de 32 bits y hay que instalar las librerias necesarias para correr paquetes de 64 bits si es el caso.
+
+Para instalar el "Sourcery CodeBench" se debe ingresar a la página web de Mentor Graphics["Sourcery CodeBench Lite 2013.11-24 for ARM EABI"](https://sourcery.mentor.com/GNUToolchain/release2635) y descargar:
 
 * IA32 GNU/Linux Installer
 
@@ -46,12 +48,18 @@ Luega hay que dirigirse a la carpeta dónde se descargó y teclear en la consola
 ```txt
 sh nombre_del_archivo.bin
 ```
-Lo cuál abrirá el Asistente Gráfico para instalarlo.
+Lo cuál abrirá el Asistente Gráfico para instalarlo. Las herramientas que serán instaladas son:
 
+* Assembler
+* Binary Utilities
+* C Library
+* Compiler
+* Debugger
+* Getting Started Guide
+* Linker
+* Math Library
+* Preprocessor
+* Profiler
 
 ### Mecanismo para acceder al sistema
 ## Instalación y configuración
-## Principales funciones del sistema (Funciones básicas)
-## Posibles errores o problemas que pueden surgir
-## Preguntas frecuentes.
-## Dónde encontrar más ayuda, y datos de contacto
