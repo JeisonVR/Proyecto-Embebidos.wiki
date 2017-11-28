@@ -116,4 +116,27 @@ Ejemplos útiles para la realización del proyecto:
 * [From 0 to STM32](http://www.playembedded.org/blog/en/2017/07/17/from-0-to-stm32/): Se explica con detalle la arquitectura ARM y los microcontroladores STM32.
 * [A close look to ChibiOS demos for STM32](http://www.playembedded.org/blog/en/2017/08/24/demos-chibios-stm32/): En este artículo se echa un vistazo profundo a los demos de ChibiOS y se explica cómo funcionan. También se ve cómo crear un nuevo proyecto y cómo modificarlo para crear aplicaciones propias.
 
+## Placa de Desarrollo
+
+### [Onion Omega2+](https://onion.io/omega2/)
+
+La Onion Omega 2+ es un computador Linux diseñado especificamente para construir aplicaciones conectadas por hardware. Esta combina el pequeño tmaño y la eficiencia energética del Arduino, con la potencia y la flexibilidad del Raspberry Pi.
+
+![](https://onion.io/wp-content/uploads/2017/04/32a0000c21857bacc875a6b5c47c75b7_original.png)
+
+Características
+Cuenta con un microprocesador System-on-a-chip, memoria DRAM DDR2, memoria flash, antena de chip y componentes adicionales.
+
+![caracteristica](https://user-images.githubusercontent.com/22533525/33327963-bea09018-d426-11e7-909e-6662f4ee00c6.png)
+
+La documentación acerca de esta tarjeta puede ser encontrada en: [https://docs.onion.io/](https://docs.onion.io/omega2-docs/index.html)
+
+### STM32F100
+
+![]()
+
+[Datasheet STM32F100](http://www.st.com/content/ccc/resource/technical/document/datasheet/dd/87/fd/2a/fb/3f/48/5c/CD00251732.pdf/files/CD00251732.pdf/jcr:content/translations/en.CD00251732.pdf)
+
+
+
 ## Mecanismo para acceder al sistema
