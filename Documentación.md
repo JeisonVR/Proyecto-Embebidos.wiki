@@ -33,6 +33,12 @@ Ejemplos útiles para la realización del proyecto:
 El periférico ADC convierte una señal de entrada análoga a una señal digital de voltaje con valores de 0 a 4095, correspondientes a 0V y 5V. En éste caso, se utilizó un ADC con 2 canales de muestreo, para obtener el dato de temperatura y el de potencia reflejada por el sensor. A continuación se muestran las configuraciones y funciones más importantes del periférico implementado:
 
 #### ADCConversionGroup
+En dicho arreglo se configuran los registros propios del ADC. Una explicación detallada del significado de cada uno de estos registros puede ser encontrada en [ADC in ChibiOS](https://github.com/ashfaqfarooqui/CaroloCup/wiki/ADC-in-ChibiOS). El ADCConversionGroup implementado para el funcionamiento del equipo fué el siguiente:
+
+
+
+
+
 #### adcStartConversion 
 
 ### PWM-ICU
