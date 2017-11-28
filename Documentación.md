@@ -97,3 +97,14 @@ pwmStart(&PWMD1, &pwmcfg);
 La función pwmStart habilita el driver 1 del PWM, pwmEnablePeriodicNotification genera un callback por cada periodo de la señal, con palSetPadMode se habilita determinado pin de salida de la STM32 como timer para el periférico ICU (Input Capture Unit), icuStart habilita el driver del ICU que captura el PWM generado con la función icuStartCapture. El periférico ICU captura el PWM generado en software, para después asignar una señal de salida del STM32. 
 
 ### Serial
+El periférico serial se utiliza para realizar la conexión OnionOmega2-STM32. Con éste periférico, se pueden observar los datos en pantalla recogidos por el ADC, además de la señal de PWM generada por el PID. Lo anterior se realiza por medio de la función chprintf:
+
+```C
+sdStart(&SD3 , NULL);
+BaseSequentialStream * chp = (BaseSequentialStream *) &SD3;
+chprintf(chp, "%u,%u,%u\r\n", samples[0][0], salida, 10000-salida);
+```
+Antes de utilizar la función chprintf, se debe habilitar el driver a utilizar del periférico serial, en éste caso se utiliza el driver para la USART3, que es la que físicamente está conectada al puerto serial ttyS1 de la OnionOmega2. BaseSequentialStream * chp indica el canal a utilizar para escribir en el puero serial de la STM32, para que la función chprintf esciba en el canal chp con determinado formato ("%u,%u,%u\r\n"). Los argumentos posteriores al formato constituyen los datos a escribir.    
+
+
+ 
