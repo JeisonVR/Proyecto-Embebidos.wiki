@@ -5,6 +5,7 @@ Se realiza un barrido controlado de la temperatura de la "Cámara de Caracteriza
 
 * Especificaciones del sistema
     * Funciones
+        * Procedimiento
     * Restricciones
     * Antecedentes
     * Elementos del sistema
