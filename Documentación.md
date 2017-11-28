@@ -63,5 +63,7 @@ Del aparte de código anterior, se destaca la especificación del número de can
 adcStart(&ADCD1, NULL);
 adcStartConversion(&ADCD1, &adcgrpcfg5, (adcsample_t*) samples, ADC_BUF_DEPTH);
 ```
+La función adcStart habilita el driver del ADC1 con el que cuenta la STM32. Dicha función debe llamarse antes de cualquier otra función del periférico. La función adcStartConversion es la que realiza la conversión de la señal análoga de voltaje a un valor entre 0 y 4095. En dicha función se especifican el driver a utilizar, la configuración realizada en el ADCConversionGroup, el buffer donde se guardaran los datos (adcsample_t*) samples) y la cantidad de muestras por canal(ADC_BUF_DEPTH).     
+
 ### PWM-ICU
 ### Serial
