@@ -131,9 +131,8 @@ Cuenta con un microprocesador System-on-a-chip, memoria DRAM DDR2, memoria flash
 
 La documentación acerca de esta tarjeta puede ser encontrada en: [https://docs.onion.io/](https://docs.onion.io/omega2-docs/index.html)
 
-### STM32F100
+### [STM32F100](http://www.st.com/en/microcontrollers/stm32f100rb.html#sw-tools-scroll)
 
-![]()
 
 [Datasheet STM32F100](http://www.st.com/content/ccc/resource/technical/document/datasheet/dd/87/fd/2a/fb/3f/48/5c/CD00251732.pdf/files/CD00251732.pdf/jcr:content/translations/en.CD00251732.pdf)
 
