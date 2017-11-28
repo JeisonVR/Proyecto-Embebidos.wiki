@@ -1,3 +1,31 @@
 ***
+# ChibiOS
+
+![](http://www.chibios.org/dokuwiki/lib/exe/fetch.php?cache=&media=logo.png)
+
+ChibiOS es un completo entorno de desarrollo para aplicaciones integradas que incluyen RTOS, HAL, controladores de periféricos, archivos de soporte y herramientas.
+ChibiOS también integra componentes externos de código abierto para ofrecer una solución completa para dispositivos integrados.
+Los componentes de ChibiOS están disponibles bajo licencias de código abierto, GPL3 o Apache 2.0, también hay varias opciones de licencia comercial.
+
+Pagina Oficial: [http://www.chibios.org/dokuwiki/doku.php](http://www.chibios.org/dokuwiki/doku.php)
+
+## ChibiOS Technical Wiki
 
 
+Además cuenta con el trabajo de páginas hermanas como "[Play Embedded](http://www.playembedded.org/blog/en/)", "[STMicroelectronics](http://www.st.com/content/st_com/en.html)", "[WolfSSL](https://www.wolfssl.com/)" y "[µGFX](https://ugfx.io/)":
+
+## Play Embedded
+Se puede encontrar recursos útiles para comenzar con los sistemas integrados: también se proporcionan medios, ejemplos y descripciones precisas. Este recurso está muy centrado en ChibiOS con muchos ejemplos, videos y guías.
+
+Ejemplos útiles para la realización del proyecto:
+
+* [Sampling and dimming (ADC and PWM)](http://www.playembedded.org/blog/en/2015/02/16/sampling-and-dimming/)
+* [Developing on STM32: introducing ChibiStudio](http://www.playembedded.org/blog/en/2017/08/02/developing-stm32-chibistudio/)
+* [A close look to ChibiOS demos for STM32](http://www.playembedded.org/blog/en/2017/08/24/demos-chibios-stm32/)
+* [From 0 to STM32](http://www.playembedded.org/blog/en/2017/07/17/from-0-to-stm32/)
+
+
+ 
+
+***
+## Referencias
