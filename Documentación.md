@@ -1,6 +1,10 @@
 ***
 ## HAL (Capa de Abstracción de Hardware)
 
+Configuración de HAL
+
+El archivo halconf.h contiene la configuración de alto nivel para todos los controladores compatibles con HAL. Los ajustes de bajo nivel, dependientes de la plataforma, están contenidos en el archivo mcuconf.h y se describen en los manuales de referencia de varias plataformas.
+
 ### [ADC Driver](http://chibios.sourceforge.net/html/group___a_d_c.html)
 
 Este módulo implementa un controlador genérico ADC (convertidor analógico a digital) que admite una variedad de modos de búfer y conversión.
@@ -33,6 +37,12 @@ This module implements a generic PWM (Pulse Width Modulation) driver.
 
 ![](http://chibios.sourceforge.net/html/dot_inline_dotgraph_13.png)
 
+### [Serial Driver](http://chibios.sourceforge.net/html/group___s_e_r_i_a_l.html)
+
+![](http://chibios.sourceforge.net/html/dot_inline_dotgraph_14.png)
 
 
+
+### cfprintf: System formatted print
+Este módulo implementa la función similar a printf () capaz de enviar datos a cualquier módulo que implemente una interfaz BaseSequentialStream. 
 
