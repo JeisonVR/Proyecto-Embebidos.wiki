@@ -1,7 +1,8 @@
 
 *** 
 ## Prototipado y pruebas
-### Diseño de la planta
+***
+## Diseño de la planta
 ### Consideraciones
 
 Los  efectos  del  calor  sobre  los  materiales  pueden  ser  varios  y  producir  cambios  en muchas  de  sus  propiedades. Precisamente los sensores FBG se ven alterados por los cambios de temperatura.
@@ -26,10 +27,11 @@ Luego se decidió que las resistencia se colocarán de forma circular alrededor 
 
 ![esquema2](https://user-images.githubusercontent.com/22533525/33248737-8c53222a-d2f4-11e7-8de7-6c6130a53478.png)
 
-
-
-### Trabajos previos (Otras plantas)
 ### Prototipo desarrollado
+En la siguiente imagen se observa el diseño de la planta con todos sus elementos:
+
+![](https://scontent.fbog4-1.fna.fbcdn.net/v/t34.0-12/24133594_1761786993834476_2117424428_n.jpg?oh=ad2440aad945ec4fb3a34355104c5d10&oe=5A1EDC88)
+
 
 
 
