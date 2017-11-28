@@ -25,12 +25,12 @@ El proyecto hace uso de sensores de Fibra Óptica por lo que en primer lugar es 
 
 ![](http://www.eluniversal.com.co/sites/default/files/201409/optical-fiber-ethernet-cable.jpg)
 
-### ¿Por qué se usa?
-Gracias a su composición, la fibra óptica permite adaptarse a diferentes tipos de condiciones geográficas, ya que el cable de fibra óptica es más liviano, lo cual permite una fácil instalación sobre redes de energía, viales y de gasoductos, entre otras, con importantes características técnicas para su funcionamiento, además, como es la inmunidad al ruido y a las interferencias electromagnéticas.
-
-###¿Qué es?
+### ¿Qué es Fibra Óptica?
 
 La fibra óptica se compone de filamentos de vidrio, aunque algunas veces se pueden encontrar de plástico. La forma de enviar información a través de la fibra óptica es a través de haces de luz, los cuales viajan dentro de ella. En telecomunicaciones, es el medio de transmisión más utilizado gracias a la gran capacidad que tiene de enviar información, ya que a través de un hilo de fibra óptica se pueden enviar millones de bits por segundo (bps) y acceder a servicios de manera simultánea con gran velocidad y calidad.
+
+### ¿Por qué se usa?
+Gracias a su composición, la fibra óptica permite adaptarse a diferentes tipos de condiciones geográficas, ya que el cable de fibra óptica es más liviano, lo cual permite una fácil instalación sobre redes de energía, viales y de gasoductos, entre otras, con importantes características técnicas para su funcionamiento, además, como es la inmunidad al ruido y a las interferencias electromagnéticas.
 
 ## Principales funciones del sistema (Funciones básicas)
 ## Posibles errores o problemas que pueden surgir
