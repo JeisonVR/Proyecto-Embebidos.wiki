@@ -57,7 +57,7 @@ Desde el computador:
 + Ejecutar el archivo queejecuta el servidor en el computador. Para esto abra una terminal de Linux en donde tenga el archivo "server.py" y escriba:
 
 ```txt
-python server.py
+./program.sh
 ```
 
 Desde La Recámara de caracterización:
