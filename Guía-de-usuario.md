@@ -8,7 +8,7 @@
 * Funcionamiento
 * Posibles errores o problemas que pueden surgir
 * Preguntas frecuentes
-* Dónde encontrar más ayuda, y datos de contacto
+* Datos de contacto
 ***
 ## Introducción
 
