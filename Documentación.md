@@ -1,34 +1,6 @@
 ***
-# ChibiOS
-
-![](http://www.chibios.org/dokuwiki/lib/exe/fetch.php?cache=&media=logo.png)
-
-ChibiOS es un completo entorno de desarrollo para aplicaciones integradas que incluyen RTOS, HAL, controladores de periféricos, archivos de soporte y herramientas.
-ChibiOS también integra componentes externos de código abierto para ofrecer una solución completa para dispositivos integrados.
-Los componentes de ChibiOS están disponibles bajo licencias de código abierto, GPL3 o Apache 2.0, también hay varias opciones de licencia comercial.
-
-Pagina Oficial: [http://www.chibios.org/dokuwiki/doku.php](http://www.chibios.org/dokuwiki/doku.php)
-
-## [ChibiOS Technical Wiki](http://wiki.chibios.org/dokuwiki/doku.php?id=start)
-Esta wiki es la principal fuente de contenido técnico relacionado con ChibiOS.  En ella se encuentra información que ayudará a entender qué es ChibiOS/RT y qué ofrece en un mundo con productos similares.
-En esta, se encontrará información como:
-
-* Documentación y guías
-* Descargas 
-* Soporte
-
-ChibiOS cuenta además con el trabajo colaborativo con páginas hermanas como "[Play Embedded](http://www.playembedded.org/blog/en/)", "[STMicroelectronics](http://www.st.com/content/st_com/en.html)", "[WolfSSL](https://www.wolfssl.com/)" y "[µGFX](https://ugfx.io/)":
-
-## Play Embedded
-Se puede encontrar recursos útiles para comenzar con los sistemas integrados: también se proporcionan medios, ejemplos y descripciones precisas. Este recurso está muy centrado en ChibiOS con muchos ejemplos, videos y guías.
-
-Ejemplos útiles para la realización del proyecto:
-
-* [Sampling and dimming (ADC and PWM)](http://www.playembedded.org/blog/en/2015/02/16/sampling-and-dimming/): Se detalla como funcionan los Convertidores Análogo-Digital (ADC), la Modulación por Ancho de Pulsos (PWM) y cómo se pueden utilizar en aplicaciones.
-* [From 0 to STM32](http://www.playembedded.org/blog/en/2017/07/17/from-0-to-stm32/): Se explica con detalle la arquitectura ARM y los microcontroladores STM32.
-* [A close look to ChibiOS demos for STM32](http://www.playembedded.org/blog/en/2017/08/24/demos-chibios-stm32/): En este artículo se echa un vistazo profundo a los demos de ChibiOS y se explica cómo funcionan. También se ve cómo crear un nuevo proyecto y cómo modificarlo para crear aplicaciones propias.
-
 ## Periféricos utilizados:
+***
 ### ADC
 El periférico ADC convierte una señal de entrada análoga a una señal digital de voltaje con valores de 0 a 4095, correspondientes a 0V y 5V. En éste caso, se utilizó un ADC con 2 canales de muestreo, para obtener el dato de temperatura y el de potencia reflejada por el sensor. A continuación se muestran las configuraciones y funciones más importantes del periférico implementado:
 
