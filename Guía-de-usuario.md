@@ -75,6 +75,7 @@ Desde La Recámara de caracterización:
 + A continuación se debe conectar el cable de alimentación a la red de energía eléctrica.
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24203561_1763730153640160_465683394_n.jpg?oh=9d151b767cc51e17d1573b2b001fe56d&oe=5A201B2D) 
 + Conectese a la red Wifi del dispositivo. Estaa se llama "Omega-37AD" y la contraseña es "12345678"
+![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24252269_2000064050020816_2009219269_n.png?oh=b6651933da071f76e18cfba47bac6703&oe=5A21417D)
 + Espere tres minutos a que la Recámara de Caracterización reconozca la red Wifi.
 + El dispositivo que realiza las mediciones y envío de datos al computador funciona de manera automática en el momento que se conecta a wifi.
 + Observe la información medida en las gráficas vistas desde el computador.
