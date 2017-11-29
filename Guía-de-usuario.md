@@ -52,7 +52,7 @@ El dispositivo permite caracterizar la responsividad (Curva Potencia vs Temperat
 Desde el computador:
 + Abra la Interfaz Gráfica. En esta se podrá visualizar tres gráficas. En las dos primeras se podrar ver la potencia del fotodetector y la Temperatura en la Recámara de Caracterización. La tercera gráfica corresponde a la Responsibidad del sensor (Potencia vs Temperatura). Adicionalmente se observa un icono azul que debe encender y apagar en el momento en que se realice la conexión.
 
-°[](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24251768_2000064036687484_1113047782_n.png?oh=599c32aa05ab17a1d6efa1262435f65b&oe=5A205530)
+![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24251768_2000064036687484_1113047782_n.png?oh=599c32aa05ab17a1d6efa1262435f65b&oe=5A205530)
 
 + Ejecutar el archivo queejecuta el servidor en el computador. Para esto abra una terminal de Linux en donde tenga el archivo "server.py" y escriba:
 
