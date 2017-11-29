@@ -78,6 +78,3 @@ chprintf(chp, "%u,%u,%u\r\n", samples[0][0], salida, 10000-salida);
 ```
 Antes de utilizar la función chprintf, se debe habilitar el driver a utilizar del periférico serial, en éste caso se utiliza el driver para la USART3, que es la que físicamente está conectada al puerto serial ttyS1 de la OnionOmega2. BaseSequentialStream * chp indica el canal a utilizar para escribir en el puero serial de la STM32, para que la función chprintf esciba en el canal chp con determinado formato ("%u,%u,%u\r\n"). Los argumentos posteriores al formato constituyen los datos a escribir.    
 
-![pinout](https://user-images.githubusercontent.com/26826268/33346622-578b6564-d45e-11e7-9054-1b554d7ec4dd.png)
- 
-![img_opt](https://user-images.githubusercontent.com/26826268/33349143-f0c5eaee-d466-11e7-86e3-51da27a429b2.png)
